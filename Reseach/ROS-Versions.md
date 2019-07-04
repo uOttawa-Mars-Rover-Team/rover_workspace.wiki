@@ -11,6 +11,7 @@
 ### ROS 2 - Dashing
 * Most recent version (Released May 31st, 2019)
 * EOL - May, 2021
+* Everything about ROS 2 [https://fkromer.github.io/awesome-ros2/](https://fkromer.github.io/awesome-ros2/)
 * Isn’t really supported by the community (package wise, since it doesn’t support ROS 1 packages), most of the packages
 below are not supported
 
@@ -152,7 +153,7 @@ below are not supported
         <td>:heavy_check_mark:</td>
     </tr>
     <tr>
-        <td rowspan="2">Vision</td>
+        <td rowspan="3">Vision</td>
         <td>opencv3 <br> (<a href="http://wiki.ros.org/opencv3">http://wiki.ros.org/opencv3</a>)
         </td>
         <td></td>
@@ -168,4 +169,11 @@ below are not supported
         <td>:heavy_check_mark:</td>
         <td>:heavy_check_mark:</td>
     </tr>
+<tr>
+<td>rviz <br> (<a href="http://wiki.ros.org/rviz">http://wiki.ros.org/rviz</a>)</td>
+        <td></td>
+        <td>:heavy_check_mark:</td>
+        <td>:heavy_check_mark:</td>
+        <td>:heavy_check_mark:</td>
+</tr>
 </table>
