@@ -1,6 +1,6 @@
 The following will describe to an extent how to configure ROS for networking across multiple devices.
 
-In our use case the Rover will be considered the **Master** ROS node with the base station (or your PC) as a **Slave** ROS node.  This simply means that roscore is being initialized on the rover pc.
+In our use case the Rover will be considered the **Master** ROS node and the base station (or your PC) as a **Slave** ROS node.  This simply means that roscore is being initialized on the rover pc.
 
 ![network_diagram](uploads/6c4d716438358cf5b423230a16998042/network_diagram.png)
 
