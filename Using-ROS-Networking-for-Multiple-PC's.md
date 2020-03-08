@@ -14,14 +14,14 @@ Be sure to do this for both the slave and master PC and make note of what each I
 
 To edit the .bashrc file run the command `nano .bashrc` (or use whatever text editor you'd like).
 
-For the .bashrc file on the **master** pc add the following lines to the bottom: <br/>
+For the .bashrc file on the **master** pc add each of the following lines to the bottom: <br/>
 `export ROS_MASTER_URI=http://localhost:11311/`<br/>
 `export ROS_HOSTNAME=<master pc ip address>`<br/>
 `export ROS_IP=<master pc ip address>`.<br/>
 
 Save your changes and source the file to bring the changes into your current terminal instance `source .bashrc`.
 
-For the .bashrc file on the **slave** pc add the following lines to the bottom: <br/>
+For the .bashrc file on the **slave** pc add each of the following lines to the bottom: <br/>
 `export ROS_MASTER_URI=http://<master pc ip address>:11311/`<br/>
 `export ROS_HOSTNAME=<slave pc ip address>`<br/>
 `export ROS_IP=<slave pc ip address>`.<br/>
