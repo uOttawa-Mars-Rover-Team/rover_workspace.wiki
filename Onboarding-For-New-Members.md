@@ -13,5 +13,14 @@ https://www.youtube.com/watch?v=iLiI_IRedhI
 NOTE: The guy in the video is using ROS Kinetic, which is a different version than us (ROS Melodic)
 
 **Installing ROS Melodic**
+Follow this installation guide:
+http://wiki.ros.org/melodic/Installation/Ubuntu
+
+Download either the Desktop-Full Install or the Desktop Install
 
 **Creating A Workspace**
+Once ROS is installed, you will need to create a Catkin Workspace. This will be the environment where you can develop, build, and install various ROS packages.
+Guide:
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+
+NOTE: make sure to select Melodic
