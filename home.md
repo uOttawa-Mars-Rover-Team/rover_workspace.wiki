@@ -12,16 +12,18 @@ This section is meant to help new team members get up to speed on the systems us
 ## Coding Practices
 This section has pages on standards to be used in the rover's software to make it easy to transition work between members.
 
-- [ROS Package README Standard]() :: The standard README.md file part of every ROS package in the rover's software.
+- [ROS Package README Standard](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/ROS-Package-README-Standard) :: The standard README.md file part of every ROS package in the rover's software.
 
 ## Research
 This section contains pages dedicated to research performed about the rover.
 
-- [GPS for Rover]() :: All about the options considered for the rover's GPS.
-- [ROS Versions]() :: Comparing the different ROS versions.
+- [GPS for Rover](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/GPS-for-Rover) :: All about the options considered for the rover's GPS.
+- [ROS Versions](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/ROS-Versions) :: Comparing the different ROS versions.
 
 ## How To
 Pages with instructions on how to do a thing with the rover's software.
+- [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
+- [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
 
 ## Misc
 Random page that don't fit into any of the categories above. 
