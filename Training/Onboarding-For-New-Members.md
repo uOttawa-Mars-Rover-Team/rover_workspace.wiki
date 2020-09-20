@@ -17,17 +17,14 @@ NOTE: The guy in the video is using ROS Kinetic, which is a different version th
 
 **Installing ROS Melodic**
 
-Follow this installation guide:
-
-http://wiki.ros.org/melodic/Installation/Ubuntu
+Follow this installation [guide](http://wiki.ros.org/melodic/Installation/Ubuntu)
 
 Download either the Desktop-Full Install or the Desktop Install
 
 **Creating A Workspace**
 
 Once ROS is installed, you will need to create a Catkin Workspace. This will be the environment where you can develop, build, and install various ROS packages.
-Guide:
-http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+[Guide](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
 NOTE: make sure to select Melodic
 
@@ -36,4 +33,5 @@ NOTE: make sure to select Melodic
 Creating simple Publisher and Subscriber Nodes:
 
 [Writing a Simple Publisher and Subscriber (Python)](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29)
+
 [Examining the Simple Publisher and Subscriber](http://wiki.ros.org/ROS/Tutorials/ExaminingPublisherSubscriber)
