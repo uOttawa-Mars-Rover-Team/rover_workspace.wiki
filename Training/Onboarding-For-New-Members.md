@@ -31,3 +31,8 @@ http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
 NOTE: make sure to select Melodic
 
+**ROS Tutorials**
+
+Creating simple Publisher and Subscriber Nodes:
+
+[Writing a Simple Publisher and Subscriber (Python)](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29)
