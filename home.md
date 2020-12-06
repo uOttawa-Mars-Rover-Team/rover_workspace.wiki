@@ -26,4 +26,4 @@ Pages with instructions on how to do a thing with the rover's software.
 - [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
 
 ## Misc
-Random page that don't fit into any of the categories above. 
+Random pages that don't fit into any of the categories above. 
