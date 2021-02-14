@@ -1,4 +1,5 @@
-**Radios**_
+**Radios**
+
 The radios we use are Cambium 900MHz PTP 450 Connectorized Radios.  These radios are managed through an embedded management agent / web server, it supports access via HTTP. Basically you connect to it like you would any other wireless router you might find sitting around.
 
 The factory default assignments are:
