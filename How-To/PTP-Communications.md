@@ -13,6 +13,7 @@ The login to the radios are the following:
 - Password: thisistheway       :nerd: 
 
 __**Radio 1**__
+
 IP Addresses:192.168.0.1
 Subnet Mask: 255.255.0.0
 Gateway IP Address: 192.168.0.0
