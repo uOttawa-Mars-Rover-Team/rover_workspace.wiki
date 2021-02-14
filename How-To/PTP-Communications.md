@@ -10,7 +10,7 @@ The factory default assignments are:
 
 The login to these devices are the following:
 - Username: uorover
-- Password: thisistheway       ...:nerd: 
+- Password: thisistheway       :nerd: 
 
 IP Addresses:192.168.0.1
 
