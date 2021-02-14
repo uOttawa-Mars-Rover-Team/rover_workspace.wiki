@@ -1,10 +1,10 @@
 The radios we use are Cambium 900MHz PTP 450 Connectorized Radios.  These radios are managed through an embedded management agent / web server, it supports access via HTTP. Basically you connect to it like you would any other wireless router you might find sitting around.
 
 The factory default assignments are:
-• Unique MAC address
-• IP address of 169.254.1.1
-• Subnet mask of 255.255.0.0
-• Network gateway address of 169.254.0.0
+-  Unique MAC address
+- IP address of 169.254.1.1
+- Subnet mask of 255.255.0.0
+- Network gateway address of 169.254.0.0
 
 IP Addresses:192.168.0.1
 
