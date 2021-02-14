@@ -8,6 +8,10 @@ The factory default assignments are:
 - Subnet mask of 255.255.0.0
 - Network gateway address of 169.254.0.0
 
+The login to these devices are the following:
+- Username: uorover
+- Password: thisistheway       ...yes I know
+
 IP Addresses:192.168.0.1
 
 This [link](https://www.cambiumnetworks.com/wp-content/uploads/2019/01/PMP_PTP-450-Series-User-Guide_Release-16_pmp-2384_000v005.pdf) is a thorough manual on the Cambium Radios. 
