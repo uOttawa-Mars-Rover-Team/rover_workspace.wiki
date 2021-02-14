@@ -12,7 +12,7 @@ The login to the radios are the following:
 - Username: uorover
 - Password: thisistheway       :nerd: 
 
-Radio 1
+**Radio 1**
 - IP Addresses:192.168.0.1
 - Subnet Mask: 255.255.0.0
 - Gateway IP Address: 192.168.0.0
