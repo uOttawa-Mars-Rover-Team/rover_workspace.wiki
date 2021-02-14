@@ -8,7 +8,7 @@ The factory default assignments are:
 - Subnet mask of 255.255.0.0
 - Network gateway address of 169.254.0.0
 
-The login to these devices are the following:
+The login to the radios are the following:
 - Username: uorover
 - Password: thisistheway       :nerd: 
 
