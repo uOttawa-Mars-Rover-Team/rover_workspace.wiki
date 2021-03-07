@@ -28,4 +28,4 @@ Pages with instructions on how to do a thing with the rover's software.
 
 ## Misc
 Random pages that don't fit into any of the categories above. 
-- [Gazebo + RTAB-Map Demo](https://gitlab.com/uorover/rover_workspace/-/wikis/Gazebo---RTAB-Map-Demo) :: How to run a demo Gazebo world.
+- [Gazebo + RTAB-Map Demo](https://gitlab.com/uorover/rover_workspace/-/wikis/Misc/Gazebo---RTAB-Map-Demo) :: How to run a demo Gazebo world.
