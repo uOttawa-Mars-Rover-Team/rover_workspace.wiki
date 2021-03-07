@@ -11,6 +11,12 @@ Once the neccessary ROS packages are installed, we can proceed. Currently there 
 
 If the models are correctly copied to the Gazebo models folders, you should be able to access them when you launch Gazebo. Next, we will use roslaunch to launch a demo Gazebo world. Navigate to the rover_workspace directory and execute: 
 
+```
+var add2 = function(number) {
+  return number + 2;
+}
+```
+
 '''
 source devel/setup.bash
 '''
