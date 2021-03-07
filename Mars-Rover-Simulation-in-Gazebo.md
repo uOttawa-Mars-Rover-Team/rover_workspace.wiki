@@ -33,4 +33,4 @@ roslaunch gazebo_simulation demo_rtabmap.launch
 
 This should open the same Gazebo world file as before, but it should also launch RTAB-Map too. A second window should pop-up and it should be showing the visual odometry, and 3D map.
 
-If you have any issues running this demo, contact Ken klorb014@uottawa.ca
+If you have any issues running this demo, contact Ken 
