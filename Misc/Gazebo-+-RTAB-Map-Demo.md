@@ -5,6 +5,11 @@ Packages required:
 - ros-melodic-gazebo-ros-control
 - ros-melodic-rtabmap-ros
 
+E.g:
+```
+sudo apt-get install ros-melodic-rtabmap-ros
+```
+
 *If you are using a different version of ROS (kinetic, noetic, etc.) install the corresponding packages. No guarantees the tutorial will work though.
 
 Once the neccessary ROS packages are installed, we can proceed. Currently there is a directory in the gazebo_rtabmap_demo called models. This dir contains models for an Xbox Kinect camera, and a generic Mars rover (In the future I will replace the Mars rover model with our actual CAD model). We need to copy these folders into the Gazebo working directory ~/.gazebo/models
