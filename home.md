@@ -24,6 +24,7 @@ This section contains pages dedicated to research performed about the rover.
 Pages with instructions on how to do a thing with the rover's software.
 - [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
 - [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
+- [Gazebo + RTAB-Map Demo](https://gitlab.com/uorover/rover_workspace/-/wikis/Mars-Rover-Simulation-in-Gazebo) :: How to run a demo Gazebo world.
 
 ## Misc
 Random pages that don't fit into any of the categories above. 
