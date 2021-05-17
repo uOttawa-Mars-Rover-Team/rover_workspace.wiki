@@ -41,3 +41,7 @@ Make sure your package is built and roscore is running then:<br>
 ### Change to a Package's Directory
 `roscd <package_name>`
 >This command acts like `cd` except for ROS packages.
+
+### Running from a Roslaunch File
+`roslaunch <package_name> <launch_filename>.launch`
+>This command runs all nodes configured to run from a roslaunch file. A roslaunch filename will end in `.launch`, so `test.launch` for example. Roslaunch makes it easy to run multiple nodes at once.
