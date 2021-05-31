@@ -1,6 +1,6 @@
 # Physical Requirement
 
-- HDMI monitor w/ 1920x1080 resolution
+- HDMI monitor w/ 1920x1080 resolution (because the nvidia sdk manager program window cannot be resized)
 - USB Type A to USB Micro Cable
 - The physical TX2 card with carrier board and power supply
 - A spare mouse and keyboard unless you like connecting and disconnecting devices (i dont)
