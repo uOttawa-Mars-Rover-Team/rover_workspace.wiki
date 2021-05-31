@@ -1,5 +1,3 @@
-[IMG_4513.HEIC](uploads/6b057e0d22896b3726cc494e9e69b2ff/IMG_4513.HEIC)
-
 # Physical Requirement
 
 - HDMI monitor w/ 1920x1080 resolution
