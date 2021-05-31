@@ -14,6 +14,7 @@
 A really straight forward guide to follow is [this one](https://spyjetson.blogspot.com/2019/11/jetsontx2-installation-osubuntu-1804.html). Follow it closely and you should be fine.
 
 # Other
-I may upload an image of the vm I'm using to make it easier for others future use. If this is still here I haven't bundled it up and put it here yet. :(
+I may upload a copy of the vm I'm using to make it easier for others future use. If this is still here I haven't bundled it up and put it here yet. :(
+
 
 ![IMG_4513](uploads/3a40b20d8f1836be6445a48b729d1a9c/IMG_4513.jpg)
