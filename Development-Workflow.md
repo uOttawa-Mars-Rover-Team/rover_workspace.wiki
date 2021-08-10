@@ -1,4 +1,4 @@
-GIT Workflow for Software Development:
+# GIT Workflow for Software Development:
 
 Our workflow consists of three main types of branches: the master branch, the testing branch, and the features branches. The following diagram depicts how the different branches interact with one another.
 
@@ -17,4 +17,4 @@ The testing branch is the main branch used during development. All feature branc
 
 Feature branches are used to develop pieces of code that will contribute functionality to our larger software project. Generally a feature branch should reflect a task described in an open Gitlab issue. When the issue is create, a feature branch will be created by branching off of the testing branch. Then, the code for the feature is developed and tested. When the code is ready to be merged back into the testing branch, a merge request must be created. At this point, other developers will have the chance to review code in the feature branch before it can be approved for merger. Once approved, the feature branch will be merged into testing. Usually when this is done, the feature branch is deleted so that GIT stays clean. When a new feature is merged with testing, developers should pull the latest changes from testing into their respective features branches so that they remain up to date.
 
-#Merge Requests
+# Merge Requests
