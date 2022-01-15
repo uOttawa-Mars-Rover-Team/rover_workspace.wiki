@@ -15,3 +15,9 @@ https://circ.cstag.ca/2021/#rules-and-regulations
 CIRC 2021 Winter:
 
 https://circ.cstag.ca/2021-winter/
+
+CIRC 2022 Winter:
+
+[Guidelines and Rules](https://circ.cstag.ca/2022-winter/rules/)
+
+[Tasks](https://circ.cstag.ca/2022-winter/tasks/)
