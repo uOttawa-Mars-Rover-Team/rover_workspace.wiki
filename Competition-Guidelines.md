@@ -1,12 +1,8 @@
 Here are the links to the most recent University Rover Challenge (URC) and Canadian International Rover Challenge (CIRC) competition rules and guidelines.
 
-URC 2021:
-
-http://urc.marssociety.org/home/requirements-guidelines
-
 URC 2022:
 
-(Pending)
+http://urc.marssociety.org/home/requirements-guidelines
 
 CIRC 2021:
 
