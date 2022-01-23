@@ -13,13 +13,13 @@ The login to the radios are the following:
 - Password: thisistheway       :nerd: 
 
 **Radio 1**
-- IP Addresses:192.168.1.201
+- IP Addresses:192.168.1.1
 - Subnet Mask: 255.255.0.0
 - Gateway IP Address: 192.168.1.1
 - Timing Master
 
 **Radio 2**
-- IP Addresses:192.168.1.202
+- IP Addresses:192.168.1.2
 - Subnet Mask: 255.255.0.0
 - Gateway IP Address: 192.168.1.1
 - Timing Slave
