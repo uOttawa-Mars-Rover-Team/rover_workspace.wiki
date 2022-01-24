@@ -27,6 +27,11 @@ The login to the radios are the following:
 - Timing Slave
 
 **Rover PC**
+- IP Addresses:192.168.1.201  **RESERVED**
+- Subnet Mask: 255.255.0.0
+- Gateway IP Address: 192.168.1.1
+
+**Base Station PC**
 - IP Addresses:192.168.1.181  **RESERVED**
 - Subnet Mask: 255.255.0.0
 - Gateway IP Address: 192.168.1.1
