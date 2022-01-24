@@ -1,9 +1,20 @@
 # Pre-Built Image
 The following is an image of the microSD card used for the uO Rover computer through the 2019-2021 seasons. It targets a Raspberry Pi 3 Model B+ and uses Ubuntu MATE 18.04 as an OS. It has not been tested on other revisions of Raspberry Pi's.
 
-Private Drive Link:
-
+Private Drive [Link](https://uottawa.sharepoint.com/sites/uORover/Shared%20Documents/Remote%20Operations/Basestation%20%26%20Rover%20Images/rover-pc.gz?csf=1&web=1&e=0rrEn2)
 User/Password: pi3/password
 
 In order to reflash an SD card with the image you can follow steps 1,3, and 4 at this [LINK](http://pi.bek.no/cloneSDcard/). Note, these steps will work on Linux/MacOS.
-# Building An Image For a New Target
+# Installing and Setting Up For a New Target
+In the event the pre-built image is not compatible with the target hardware a new install of Ubuntu 18.04 will need to be created. The following steps should get you 90% of the way there however you'll most likely have to deal with the odd bug.
+
+The steps to follow in this process would be:
+1. Install Ubuntu 18.04 onto the new target hardware.
+2. Clone the rover_workspace onto the file system of the new target hardware. (Check out the "Getting Started" section of the main readme)
+3. Set Linux-specific network configurations, ROS network environment variables, and symbolic links. **THIS LAST STEP IS VERY IMPORTANT**
+
+#### Linux-specific network configurations
+
+#### ROS network environment variables
+
+#### Symbolic links
