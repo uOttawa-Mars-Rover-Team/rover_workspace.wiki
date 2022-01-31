@@ -1,7 +1,10 @@
 **Environment Setup**
 
 1. [Install VirtualBox (or VMware)](https://www.youtube.com/watch?v=sB_5fqiysi4)
-2. Set up virtual machine (VM) with [ubuntu18.04 Bionic Beaver](https://codebots.com/library/techies/ubuntu-18-04-virtual-machine-setup)
+2. [Set up a virtual machine](https://brb.nci.nih.gov/seqtools/installUbuntu.html) (VM) with ubuntu 18.04 Bionic Beaver. You can download the desktop image [here](https://releases.ubuntu.com/18.04/). 
+
+**PLEASE NOTE: The instructions are for Ubuntu 14.01 Desktop. However, we use Ubuntu 18.04 Desktop (NOT SERVER).**
+
 
 **What Is ROS?**
 
