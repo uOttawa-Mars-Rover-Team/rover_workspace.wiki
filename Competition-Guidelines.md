@@ -2,7 +2,9 @@ Here are the links to the most recent University Rover Challenge (URC) and Canad
 
 URC 2022:
 
-http://urc.marssociety.org/home/requirements-guidelines
+[Requirements and Guidelines](http://urc.marssociety.org/home/requirements-guidelines)
+
+[Recommendations from Judges](https://urc.marssociety.org/home/resources/urc-advice)
 
 CIRC 2021:
 
