@@ -3,6 +3,8 @@ Welcome to the uOttawa Mars Rover Wiki.
 # Pages
 Listed below are the pages available on this wiki.
 
+**Competition Guidelines** can be found on [this page](https://gitlab.com/uorover/rover_workspace/-/wikis/Competition-Guidelines).
+
 ## Training
 This section is meant to help new team members get up to speed on the systems used in the software of the rover.
 
@@ -14,6 +16,8 @@ This section has pages on standards to be used in the rover's software to make i
 
 - [ROS Package README Standard](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/ROS-Package-README-Standard) :: The standard README.md file part of every ROS package in the rover's software.
 
+- [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
+
 ## Research
 This section contains pages dedicated to research performed about the rover.
 
@@ -22,8 +26,19 @@ This section contains pages dedicated to research performed about the rover.
 
 ## How To
 Pages with instructions on how to do a thing with the rover's software.
+
 - [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
+
+- [PTP Communications Configurations](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/PTP-Communications-Configurations) :: Has the configurations for our comm system radios.
+
 - [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
+
+- [Re Flashing the TX2](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Re-Flashing-the-TX2) :: How to flash the Jetson TX2 with Ubuntu 18.04.
+
+- [Rover Computer Setup](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Rover-Computer-Setup) :: How to set up the Raspberry Pi computer (our main computer) for the rover. 
+
+- [Setup and Run RealSense D435 on VirtualBox with Rtabmap](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-RealSense-D435-on-VirtualBox-with-Rtabmap) :: Tips for connecting the RealSense D435 to VirtualBox.
+
 
 
 ## Misc
