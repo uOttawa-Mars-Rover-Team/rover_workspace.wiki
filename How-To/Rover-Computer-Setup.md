@@ -17,5 +17,14 @@ The steps to follow in this process would be:
 #### Linux-specific network configurations
 
 #### ROS network environment variables
+***SET .bashrc FILE***
+
+To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text editor you'd like).
+
+Add each of the following lines to the bottom of the file:
+
+      export ROS_MASTER_URI=http://localhost:11311/
+      export ROS_HOSTNAME=<master pc ip address>
+      export ROS_IP=<master pc ip address>
 
 #### Symbolic links
