@@ -26,4 +26,6 @@ To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text 
       export ROS_IP=192.168.1.201
 
 After making the edit, run `source ~/.bashrc` for the changes to take place in your current bash environment.
+
+This method follows the guidelines provided from the [ROS Networking for Multiple PC's](How To/ROS Networking for Multiple PC's) page.
 ## Symbolic links
