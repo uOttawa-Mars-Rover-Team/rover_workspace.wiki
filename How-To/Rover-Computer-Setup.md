@@ -19,12 +19,11 @@ The steps to follow in this process would be:
 ### ROS network environment variables
 ***SET .bashrc FILE***
 
-To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text editor you'd like).
-
-Add each of the following lines to the bottom of the file:
+To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text editor you'd like). Add each of the following lines to the bottom of the file:
 
       export ROS_MASTER_URI=http://localhost:11311/
       export ROS_HOSTNAME=192.168.1.201
       export ROS_IP=192.168.1.201
 
+After making the edit, run `source ~/.bashrc` for the changes to take place in your current bash environment.
 ### Symbolic links
