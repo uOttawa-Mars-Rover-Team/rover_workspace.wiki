@@ -14,9 +14,9 @@ The steps to follow in this process would be:
 2. Clone the rover_workspace onto the file system of the new target hardware. (Check out the "Getting Started" section of the main readme)
 3. Set Linux-specific network configurations, ROS network environment variables, and symbolic links. **THIS LAST STEP IS VERY IMPORTANT**
 
-#### Linux-specific network configurations
+### Linux-specific network configurations
 
-#### ROS network environment variables
+### ROS network environment variables
 ***SET .bashrc FILE***
 
 To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text editor you'd like).
@@ -27,4 +27,4 @@ Add each of the following lines to the bottom of the file:
       export ROS_HOSTNAME=<master pc ip address>
       export ROS_IP=<master pc ip address>
 
-#### Symbolic links
+### Symbolic links
