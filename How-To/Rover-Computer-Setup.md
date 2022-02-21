@@ -21,11 +21,30 @@ The steps to follow in this process would be:
 
 To edit the .bashrc file run the command `nano ~/.bashrc` (or use whatever text editor you'd like). Add each of the following lines to the bottom of the file:
 
-      export ROS_MASTER_URI=http://localhost:11311/
-      export ROS_HOSTNAME=192.168.1.201
-      export ROS_IP=192.168.1.201
+    export ROS_MASTER_URI=http://localhost:11311/
+    export ROS_HOSTNAME=192.168.1.201
+    export ROS_IP=192.168.1.201
 
 After making the edit, run `source ~/.bashrc` for the changes to take place in your current bash environment.
 
 This method follows the guidelines provided from the [ROS Networking for Multiple PC's](How To/ROS Networking for Multiple PC's) page.
 ## Symbolic links
+We've opted to use symlinks to more reliably identify the USB devices being connected and disconnected to the rover PC.
+
+To create this file run the following command `sudo nano /etc/udev/rules.d/99-usb-serial.rules`, copy the following into the file and save.
+
+    # set up symlinks to make arduinos easier to identify in /dev
+    
+    # Example symlink using serial as an identifier attribute
+    KERNEL=="ttyACM*", ATTRS{serial}=="556393031353516071E0", SYMLINK+="genuine_uno"
+
+    # rover drive system arduino nano
+    KERNEL=="ttyUSB*", ATTRS{idProduct}=="7523", SYMLINK+="drive_nano"
+
+Reload the udev rules by running `udevadm control --reload-rules`.
+
+If everything went well you should be able to find the newly creating symlink in /dev `ls /dev | grep genuine` or `ls /dev | grep drive`
+
+**_Note_**: The symlink for "rover drive system arduino nano" should be using ATTRS{serial} (unique to the board) rather than ATTRS{idProduct} (unique to the nano boards), we should change this ASAP.
+
+More info on creating symlinks [here](https://msadowski.github.io/linux-static-port/)
