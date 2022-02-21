@@ -15,6 +15,12 @@ The steps to follow in this process would be:
 3. Set Linux-specific network configurations, ROS network environment variables, and symbolic links. **THIS LAST STEP IS VERY IMPORTANT**
 
 ## Linux-specific network configurations
+Within Linux, the rover PC should be assigned a static IP address of 192.168.1.201 when connected directly to the radio over ethernet.
+
+* IP Addresses:192.168.1.201
+* Subnet Mask: 255.255.0.0
+* Gateway IP Address: 192.168.1.1
+
 
 ## ROS network environment variables
 ***SET .bashrc FILE***
