@@ -1,5 +1,9 @@
 Use this page as a quick reference for common ROS commands. Add new commands you feel could be useful to others.
 
+## Installing Packages for ROS
+
+ROS packages can be installed via APT with the command `sudo apt install ros-<ros_version>-<package_name>`. We use ROS Melodic, so we will always use `melodic` for the `<ros_version>`. In the package name, replace spaces or underscores with a dash. For example, to install the realsense2_camera package we would run `sudo apt install ros-melodic-realsense2-camera`.
+
 # ROS Commands
 
 ### Setup ROS Environment
