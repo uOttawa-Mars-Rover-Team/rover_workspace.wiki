@@ -16,6 +16,12 @@ Make sure the source branch is testing. It should be this by default, but it doe
 
 On your VM, open a terminal and navigate to your local copy of the repo by running ```cd ~/rover_workspace```. Run ```git fetch``` which will update the list of branches from our remote repository (what you see on Gitlab) without pulling. Make sure you have no uncommited changes on you current branch by running ```git status``` which shows the current status of your branch. If you have changes that you don't want to commit yet you might be interested in running ```git stash``` but I would recommend you read more about it [here](https://www.atlassian.com/git/tutorials/saving-changes/git-stash) first. It's a very useful command. Once you are ready to change to your new branch, run ```git checkout <branch-name>```.
 
+Please see our page on our [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) for why you should branch off testing.
+
 # Creating a Pull Request
+
+There's multiple ways to do a pull request. One way is through the Merge Requests tab on the sidebar. Personally, I like to Repository, then Compare.
+
+Next select your branch as the source (here I've choosen GPS_Kalman_filter, it's an old branch) and 'testing' as the target (it should be that by default). Click compare and you should see the differences between you branch and testing. Give it a quick check over to make sure everything is as you expect it to be.Next click Create merge request. This will open a new page with lots of things we don't really care about for our purposes and you can leave as is, but feel free to check them out. The one thing you do need to do is to give a brief description of your changes so that people you go to review your code know what you've done.You can also review the changes that you will be merging into the main branch here too. When everything looks good and you're happy with it click the blue Create merge request button. You should then see your merge request show up on the Merge requests page
 
 # Reviewing a Pull Request
