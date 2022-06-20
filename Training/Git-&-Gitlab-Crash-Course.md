@@ -20,8 +20,20 @@ Please see our page on our [Development Workflow](https://gitlab.com/uorover/rov
 
 # Creating a Pull Request
 
-There's multiple ways to do a pull request. One way is through the Merge Requests tab on the sidebar. Personally, I like to Repository, then Compare.
+There's multiple ways to do a pull request. One way is through the Merge Requests tab on the sidebar which has a similar set of steps. Personally, I like to select Repository from the sidebar, then Compare.
 
-Next select your branch as the source (here I've choosen GPS_Kalman_filter, it's an old branch) and 'testing' as the target (it should be that by default). Click compare and you should see the differences between you branch and testing. Give it a quick check over to make sure everything is as you expect it to be.Next click Create merge request. This will open a new page with lots of things we don't really care about for our purposes and you can leave as is, but feel free to check them out. The one thing you do need to do is to give a brief description of your changes so that people you go to review your code know what you've done.You can also review the changes that you will be merging into the main branch here too. When everything looks good and you're happy with it click the blue Create merge request button. You should then see your merge request show up on the Merge requests page
+![image](uploads/c887d99f8a32c101dc56553cb30b7213/image.png)
+
+Next select your branch as the source (here I've choosen GPS_Kalman_filter, it's an old unused branch) and 'testing' as the target (it should be that by default). Click 'Compare' and you should see the differences between you branch and testing. Give it a quick check over to make sure everything is as you expect it to be.
+
+![image](uploads/bf3e5254e3b91760b866fdf034b30af9/image.png)
+
+Next click 'Create merge request'. This will open a new page with lots of things we don't really care about for our purposes and you can leave as is, but feel free to check them out. The one thing you do need to do is to give a brief description of your changes so that the people who review your code know what you've done.
+
+![image](uploads/64c542b33aa838e26168a4e505f646b8/image.png)
+
+You can also review the changes that you will be merging into the main branch here too. When everything looks good and you're happy with it click the blue 'Create merge request' button. You should then see your merge request show up on the Merge requests page.
+
+![image](uploads/ed81aae0cb67b611e6314f2c2c10aaba/image.png)
 
 # Reviewing a Pull Request
