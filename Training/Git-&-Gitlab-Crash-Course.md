@@ -1,4 +1,4 @@
-There are many excellent tutorials on Git and Gitlab available via Google. This page is mainly meant for those who have used Git before and only need a quick refresher or those who have used Github but not Gitlab.
+There are many excellent tutorials on Git and Gitlab available via Google. This page is mainly meant for those who have used Git before and only need a quick refresher or those who have used Github but not Gitlab. A cheat sheet of git commands is available at the end of the page.
 
 # Creating a Branch
 
@@ -41,3 +41,9 @@ You can also review the changes that you will be merging into the main branch he
 # Reviewing a Pull Request
 
 As per our [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) all pull requests need 2 approvals to be merged into testing. Anybody can review a pull request. 
+
+**TODO**: add this
+
+# Git Cheat Sheet
+
+**TODO**: add this
