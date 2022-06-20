@@ -1,4 +1,4 @@
-There are many excellent tutorials on Git and Gitlab available via Google. This page is mainly meant for those you have used Git before and only need a quick refresher or those who have used Github but not Gitlab.
+There are many excellent tutorials on Git and Gitlab available via Google. This page is mainly meant for those who have used Git before and only need a quick refresher or those who have used Github but not Gitlab.
 
 # Creating a Branch
 
