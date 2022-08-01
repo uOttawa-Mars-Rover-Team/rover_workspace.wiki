@@ -20,7 +20,7 @@ We will have some of this at the bay but not all. Since things can get lost it's
 
 ## Where is Everything Else?
 
-The GNC team stuff is stored in the upper grey cabinets at the back of the bay above the desk. These cabinets contain all our spare sensors, cameras, USB hubs, Arduinos, Jetson, Pi, comms cables etc. The comms cables and anything needed for comms is in the cardboard box marked 'Comms'. For now, the Pi is also stored in that box so it isn't lost. PLEASE DO NOT LOOSE THAT BOX OR ANYTHING IN IT. I will cry. Our rover doesn't work without that stuff.
+The GNC team stuff is stored in the upper grey cabinets at the back of the bay above the desk. These cabinets contain all our spare sensors, cameras, USB hubs, Arduinos, Jetson, Pi, comms cables etc. The comms cables and anything needed for comms is in the cardboard box marked 'Comms'. For now, the Pi is also stored in that box so it isn't lost. __PLEASE DO NOT LOOSE THAT BOX OR ANYTHING IN IT.__ I will cry. Our rover doesn't work without that stuff.
 
 There should also be an assorted array of USB cables and gamepads in one of the drawers on the left side of the desk. These do not include the spare cables used for Arduinos. Those should be stored with the Arduinos in the upper cabinets.
 
