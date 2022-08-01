@@ -57,4 +57,7 @@ We run the software on the Rover pretty much the same way we run it on our lapto
 2. Use ```git branch``` to check which branch of the software you are currently on.
 3. Use ```git checkout <branch-name>``` to checkout to the correct branch. Hint: you may need to use ```git fetch``` to get any new branches that have been created since the last time the rover Pi was on.
 4. Run ```git pull``` to get any new code updates to that branch.
-5. 
+5. Build and run ROS as you normally would. (NOTE: eventually, we will have a roslaunch file for the rover, but as of now, we don't). Run ```source /opt/ros/melodic/setup.bash```, ```catkin_make```, and ```source ./devel/setup.bash```.
+6. To run the drive system software make sure you are on the ```teleop_twist_joy``` branch and use the roslaunch file drive launch. To launch the drive system correctly run ```roslaunch teleop_twist_joy drive.launch```. Make sure you have a gmaepad plugged into the Pi. (In competition the gamepad would be plugged into our base station computer)
+
+Hint: the ROS Cheat Sheet Page may be helpful for debugging. It includes the commands to view which messages are publishing and what. It is available [here](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS-Cheat-Sheet).
