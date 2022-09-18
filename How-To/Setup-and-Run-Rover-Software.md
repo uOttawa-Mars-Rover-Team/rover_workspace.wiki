@@ -36,7 +36,7 @@ As a courtesy to your future self and everybody else on the team, if you take so
 5. Plug the Pi into the Micro USB cable in the rover. You should see an LED beside the power cable on the Pi turn on. The word power will be written beside it. This will indicate that the Pi has power.
 6. Give the Pi a couple minutes to start up. On the screen you should see a bunch of colours and then the raspberry Pi logo.
 7. You should eventually reach an Ubuntu login screen. The Pi's current password is 'password'.
-8. You may need to update the current date and time. Run ```date``` in the command line, or check the clock on the top of the screen to see what the Pi currently thinks it is. Then run ```sudo date --set="2015-09-30 10:05:00"``` with the correct time and date. Then run ```sudo hwclock --systohc``` to update the hardware clock for the BIOS. Please see [this post](https://askubuntu.com/questions/679988/how-to-change-ubuntus-server-date-and-time-via-command-line) for more info.
+8. You may need to update the current date and time. Run ```date``` in the command line, or check the clock on the top of the screen to see what the Pi currently thinks it is. Then run ```sudo date --set="2015-09-30 10:05:00"``` with the correct time and date. Please see [this post](https://askubuntu.com/questions/679988/how-to-change-ubuntus-server-date-and-time-via-command-line) for more info.
 9. If you plan to pull from our git repo or update/install software you will need to connect to wifi. On the top right of the screen you should be able to see the current connection status. If there is no little wifi symbol or it has a question mark, you are not connected. To connect to a wifi network open Settings > Wifi and select the network you want to connect to.
 
 __NOTE:__ We will not have Wifi at a competition so make sure the rover has the latest code before we go. 
@@ -52,6 +52,8 @@ __NOTE:__ We will not have Wifi at a competition so make sure the rover has the 
 # 2 Run the Software
 
 We run the software on the Rover pretty much the same way we run it on our laptops for development.
+
+**NOTE:** If not using radios, make sure to run ```nano ~/.bashrc``` and make sure that any lines referring to ```ROS_MASTER_URI```, ```ROS_HOSTNAME``` and ```ROS_IP``` are commented out. These are used for the radios so that ROS knows where it needs to send messages to. If you don't have radios it will just cause problems.
 
 1. Navigate to rover_workspace on the Pi. ```cd ~/rover_workspace```
 2. Use ```git branch``` to check which branch of the software you are currently on.
