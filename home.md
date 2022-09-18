@@ -19,6 +19,8 @@ This section has pages on standards to be used in the rover's software to make i
 
 - [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
 
+- [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) :: What is expected of Code Reviews.
+
 ## Research
 This section contains pages dedicated to research performed about the rover.
 
