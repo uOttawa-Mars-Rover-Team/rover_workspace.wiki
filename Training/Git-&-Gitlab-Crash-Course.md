@@ -42,8 +42,57 @@ You can also review the changes that you will be merging into the main branch he
 
 As per our [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) all pull requests need 2 approvals to be merged into testing. Anybody can review a pull request. 
 
-**TODO**: add this
+To see all the current merge requests, click on 'Merge requests' on the sidebar. This will show a list of all current merge requests.
+
+> ![image](uploads/a16ac1b578ce70549b4f53e3c10e5be7/image.png)
+
+Select the merge request you want to review from the list. This will open the pull request page which shows lots of relevant info for the pull request including the description and all the current comments from other reviewers. Below the title there are four tabs: Overview, Commits, Pipelines and Changes. The most useful of these for a review will be Changes. The Changes tab allows you to easily see what has changed on this branch. (and what accepting and merging this branch in will change on the parent branch).
+
+> ![image](uploads/878a6d570d182f105c32685cc999928a/image.png)
+
+Please see the [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) for what is expected of code review comments. 
+
+To create a new comment, hover over the line you want to leave the comment on and click the blue comment icon.
+
+> ![image](uploads/43b6e1f82aa5b08360110a164892a28b/image.png)
+
+Add you comment in the provided window. You can either add the comment directly with 'Add comment now' or start a code review with 'Start a review'. Doing a code review will allow you make multiple comments but not publish them until you're done the review. This means the nobody else will see them until you're done. Starting a code review will add this bar to the bottom of your screen.
+
+> ![image](uploads/b1a4e29bc267e66cea70c7bfcb9bbb2c/image.png)
+
+The bar allows you to quickly see all your pending comments or finish the review. After you're done looking at the code and making comments, click 'Finish review'. This will open a box for you to add a summary comment and chose whether you want to accept the pull request or not. Checking 'Approve pull request' will mark it as approved. Clicking 'Submit review' will publish all the comments and finish the review.
+
+> ![image](uploads/6fd21ba0a6d9dac2459640837ec19291/image.png)
+
+If you don't want to use Gitlab's code review feature but you do want to Approve a pull request, this can be done on the Overview tab by clicking the 'Approve' button under the description.
+
+> ![image](uploads/ecaea0e5840869d047a01c1759e49e45/image.png)
+
 
 # Git Cheat Sheet
 
 **TODO**: add this
+
+git status
+
+git add
+
+git commit
+
+git pull
+
+git push
+
+git branch
+
+git fetch
+
+git stash
+
+git stash save
+
+git stash list
+
+git stash pop
+
+git stash apply
