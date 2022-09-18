@@ -1,0 +1,19 @@
+Any new code added to our main 'testing' branch needs to go through a code review and get two approvals from reviewers. This page explains what is expected of code reviews.
+
+When some code is ready to added to testing the author will create a pull request and let the rest of the team know that they would like code reviews done. Two people will then review the code and leave comments where they feel things can be improved. The author will then go back through the comments and make the changes they feel are necessary based on the comments. When they're done the author lets the reviewers know the code is ready for review again. The reviewers look the code over again and may decide to leave more comments. This cycle continues until both reviewers decide the code is ready to be merged in an Approve the pull request. This normally only takes 1-3 cycles depending on the size of the request and the complexity of the code. (I've personally had code reviews go through ~7 review cycles at work a couple times so please don't stress if your pull request takes more cycles to get sorted out. Sometimes that's just the way things go. That doesn't make you a bad coder. :) ) 
+
+As a reviewer it is your job to read through the changes that have been made to the code. The point of a code review is to change for any obvious bugs that may cause problems for us later, make sure the code is clear and easy to read, make sure it follows a good architecture and has all the info it needs to be understood by somebody else. The point of a code review is to ensure our code is the best it can be and make it easier for us to continue to use in the future. 
+
+__Note:__ It's important to keep in mind that almost all comments made are to be treated as suggestions. At the end of the day the author is responsible to knowing their code best and they may push back if they feel a change would make the code worse. They may have considered/be aware of things the reviewer isn't. (If that's the case, there should probably be a comment added so that info doesn't get lost.)
+
+__Things that you should check for during a code review:__
+* Is the standard README present and completed to a level of detail that you feel you could use the package?
+* Are there sufficient comments throughout the code that you understand what it's doing? (You don't need comments for everything, if variables and functions are well named that will take care of most of it.)
+* Are there any parts of the code that you don't understand?
+* Is the code clean? (Are there lots of commented out lines that should be removed? Are there chunks of code that don't do anything? Are there unused/unnecessary variables, functions or files?) 
+* Is there a potentially better way to do something? (NOTE: Just because a teammate has done it differently from how you would do it doesn't mean it's wrong. What this check is about is if there is a way to do it that will make the algorithm faster, clearer, easier to understand, etc. Is there an actual advantage to the change?)
+* Are there any roslaunch files? (not all packages will need them) Is it well documented in the file what it is to be used for?
+* Is there any part of the code that looks like it might cause a bug? Things like a potentially misnamed variables or code that seems off?
+* Does the code follow good coding practices and standards? (Not everybody will know proper coding standards yet, so we'll have to help each other here.)
+
+**IMPORTANT:** All comments made on code reviews shall be *kind, respectful and helpful*. Code reviews are places for constructive criticism, not bullying or belittling. Everybody comes to this team with varying levels of experience and knowledge and even the most experienced programmers make mistakes. As teammates our job is to help each other.
