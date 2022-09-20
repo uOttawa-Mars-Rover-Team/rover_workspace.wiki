@@ -44,6 +44,14 @@ __NOTE:__ We will not have Wifi at a competition so make sure the rover has the 
 ## 1.2 Setup Radios
 (include dashboard?) Not needed for the 7th.
 
+1. Plug them in (PoE and LAN connections).
+2. Plug in all USBs to Pi.
+2. plug in monitor, keyboard and mouse to Pi.
+3. Connect power to pi.
+4. Make sure Estop is off and plug in battery.
+5. Turn on Estop. Power lights should turn on.
+6. check the connection (check for loose wires), radios take a bit to talk to each other. Try pinging the other address from each computer. Can connect to radio's IP on the browser the connect radio status.
+
 ## 1.3 Setup Rover
 
 1. Plug the Arduino connected to the drive system into the Pi.
