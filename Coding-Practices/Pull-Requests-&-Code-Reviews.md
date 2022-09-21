@@ -15,5 +15,6 @@ __Things that you should check for during a code review:__
 * Are there any roslaunch files? (not all packages will need them) Is it well documented in the file what it is to be used for?
 * Is there any part of the code that looks like it might cause a bug? Things like a potentially misnamed variables or code that seems off?
 * Does the code follow good coding practices and standards? (Not everybody will know proper coding standards yet, so we'll have to help each other here.)
+* Was the code tested? (need to make sure it also doesn’t break anything else too)
 
 **IMPORTANT:** All comments made on code reviews shall be *kind, respectful and helpful*. Code reviews are places for constructive criticism, not bullying or belittling. Everybody comes to this team with varying levels of experience and knowledge and even the most experienced programmers make mistakes. As teammates our job is to help each other.
