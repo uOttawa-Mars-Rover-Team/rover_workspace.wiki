@@ -1,7 +1,7 @@
 **Environment Setup**
 
 1. [Install VirtualBox (or VMware)](https://www.youtube.com/watch?v=sB_5fqiysi4)
-2. [Set up a virtual machine](https://brb.nci.nih.gov/seqtools/installUbuntu.html) (VM) with ubuntu 18.04 Bionic Beaver. You can download the desktop image [here](https://releases.ubuntu.com/18.04/). 
+2. Set up a virtual machine (VM) on [VirtualBox](https://brb.nci.nih.gov/seqtools/installUbuntu.html) or on [VMware](https://linuxhint.com/install_ubuntu_vmware_workstation/) with ubuntu 18.04 Bionic Beaver. You can download the desktop image [here](https://releases.ubuntu.com/18.04/). 
 
 **PLEASE NOTE: The instructions are for Ubuntu 14.01 Desktop. However, we use Ubuntu 18.04 Desktop (NOT SERVER).**
 
