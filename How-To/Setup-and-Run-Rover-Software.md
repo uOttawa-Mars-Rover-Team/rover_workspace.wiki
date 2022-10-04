@@ -33,7 +33,8 @@ As a courtesy to your future self and everybody else on the team, if you take so
 2. Plug the mouse and keyboard into the USB ports on the end of the Pi.
 3. Plug the screen into the HDMI port. Plug the screen's power cord in.
 4. Plug the rover's batteries in and make sure the rover has power. (The e-stop, big red switch, may need to be turned off before we get power, IDK)
-5. Plug the Pi into the Micro USB cable in the rover. You should see an LED beside the power cable on the Pi turn on. The word power will be written beside it. This will indicate that the Pi has power.
+5. There should be two jumper cables loose on the rover (at the time of writing they were yellow and green). They are connected to the little Voltage Regulator Module on the side of the rover. These will provide power for the Pi. They need to be connected to the 5V and Gnd pins on the Pi. (See diagram below, top right.) At the time of writing the green cable goes to Gnd and the yellow cable goes to 5V. Be careful to not get them flipped, the Pi might get not take itwellOnce it's plugged in, you should see an LED beside the power cable on the Pi turn on. The word power will be written beside it. This will indicate that the Pi has power.
+![image](uploads/d2aefff1047dce6c53d9d8da91ee609e/image.png)
 6. Give the Pi a couple minutes to start up. On the screen you should see a bunch of colours and then the raspberry Pi logo.
 7. You should eventually reach an Ubuntu login screen. The Pi's current password is 'password'.
 8. You may need to update the current date and time. Run ```date``` in the command line, or check the clock on the top of the screen to see what the Pi currently thinks it is. Then run ```sudo date --set="2015-09-30 10:05:00"``` with the correct time and date. Please see [this post](https://askubuntu.com/questions/679988/how-to-change-ubuntus-server-date-and-time-via-command-line) for more info.
