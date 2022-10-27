@@ -16,7 +16,12 @@ in one terminal. If the terminal prints an error like:
 [ WARN] [1600619385.110816284]: Device 1/1 failed with exception: failed to set power state
 [ERROR] [1600619385.110863734]: The requested device with  is NOT found. Will Try again.
 ```
-Please see problem 2.   
+Please see problem 2.  
+If the terminal prints out a many-line block of warnings, all similar to this:
+```
+(messenger-libusb.cpp:42) control_transfer returned error, index: 768, error: Resource temporarily unavailable, number: 11
+```
+Ignore it (for now) and open another terminal window, then continue to step 5.
 5. Now run 
 ```
 $ roslaunch rtabmap_ros rtabmap.launch \
@@ -26,7 +31,7 @@ $ roslaunch rtabmap_ros rtabmap.launch \
     camera_info_topic:=/camera/color/camera_info \
     approx_sync:=false
 ```
-You should see a window open up like what is seen at the end of the tutorial linked above. If it shows black, see problem 3.
+You should see a window open up like what is seen at the end of the tutorial linked above. If it shows black and you had the block of warnings mentioned in the previous step, see problem 3.
 
 # Problems
 
@@ -46,6 +51,11 @@ Please see this github issue: https://github.com/IntelRealSense/realsense-ros/is
 2. If you are missing the file, copy the file from https://github.com/IntelRealSense/librealsense/blob/master/config/99-realsense-libusb.rules into the directory.
 3. Try disconnecting and reconnecting the camera.
 
-## Problem 3: The camera's feed in RTAB-Map is black
+## Problem 3: The camera's feed in RTAB-Map is black via warning block of control_transfer returned errors
 Please see this github issue: https://github.com/IntelRealSense/realsense-ros/issues/1663
-1. 
+1. Go to the terminal where step 4 was ran, kill it (Ctrl+C), then run this:
+```
+$ roslaunch realsense2_camera rs_camera.launch align_depth:=true inital_reset:=true
+```
+2. Kill then rerun step 5.
+Note: this process may not be needed to be done again after the first time.
