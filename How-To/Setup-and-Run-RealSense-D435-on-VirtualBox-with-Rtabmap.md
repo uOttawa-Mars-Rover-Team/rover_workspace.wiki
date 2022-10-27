@@ -58,4 +58,5 @@ Please see this github issue: https://github.com/IntelRealSense/realsense-ros/is
 $ roslaunch realsense2_camera rs_camera.launch align_depth:=true inital_reset:=true
 ```
 2. Kill then rerun step 5.
+
 Note: this process may not be needed to be done again after the first time.
