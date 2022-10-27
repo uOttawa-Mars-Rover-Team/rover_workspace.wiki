@@ -26,7 +26,7 @@ $ roslaunch rtabmap_ros rtabmap.launch \
     camera_info_topic:=/camera/color/camera_info \
     approx_sync:=false
 ```
-You should see a window open up like what is seen at the end of the tutorial linked above.
+You should see a window open up like what is seen at the end of the tutorial linked above. If it shows black, see problem 3.
 
 # Problems
 
@@ -45,3 +45,7 @@ Please see this github issue: https://github.com/IntelRealSense/realsense-ros/is
 1. Go to /etc/udev/rules.d/ and check if you are missing 99-realsense-libusb.rules
 2. If you are missing the file, copy the file from https://github.com/IntelRealSense/librealsense/blob/master/config/99-realsense-libusb.rules into the directory.
 3. Try disconnecting and reconnecting the camera.
+
+## Problem 3: The camera's feed in RTAB-Map is black
+Please see this github issue: https://github.com/IntelRealSense/realsense-ros/issues/1663
+1. 
