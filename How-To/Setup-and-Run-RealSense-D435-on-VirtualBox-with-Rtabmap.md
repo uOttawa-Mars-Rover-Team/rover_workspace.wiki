@@ -2,7 +2,8 @@ A quick set up steps I had to follow to get the RealSense D435 working on my Vir
 
 # Connect The Camera and Run Rtabmap nodes
 1. Plug the camera in via usb to your laptop.
-2. In the top left corner of your VirtualBox, click Devices > USB > Intel(R) RealSense(TM) Depth Camera 435 and make sure it is checked. Try clicking it if it is not. See problem 1 if the camera does not connect.
+2a. In the top left corner of your VirtualBox, click Devices > USB > Intel(R) RealSense(TM) Depth Camera 435 and make sure it is checked. Try clicking it if it is not. See problem 1 if the camera does not connect.
+2b. For VMware, look in the top left corner. Click Player > Removable Devices > Intel(R) RealSense(TM) Depth Camera 435 and make sure that it says "Disconnected (Connected to host)". If it isn't, connect it. See problem 1 if the camera does not connect.
 3. Now for rtabmap. Run `sudo apt-get install ros-melodic-rtabmap-ros` and `sudo apt-get install ros-melodic-realsense2-camera` to install the correct packages.   
 4. Now to start the correct nodes. See this tutorial: http://wiki.ros.org/rtabmap_ros/Tutorials/HandHeldMapping
 Run 
