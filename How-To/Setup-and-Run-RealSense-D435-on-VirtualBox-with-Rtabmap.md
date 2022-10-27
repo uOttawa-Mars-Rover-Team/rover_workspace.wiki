@@ -22,6 +22,7 @@ If the terminal prints out a many-line block of warnings, all similar to this:
 (messenger-libusb.cpp:42) control_transfer returned error, index: 768, error: Resource temporarily unavailable, number: 11
 ```
 Ignore it (for now) and open another terminal window, then continue to step 5.
+
 5. Now run 
 ```
 $ roslaunch rtabmap_ros rtabmap.launch \
