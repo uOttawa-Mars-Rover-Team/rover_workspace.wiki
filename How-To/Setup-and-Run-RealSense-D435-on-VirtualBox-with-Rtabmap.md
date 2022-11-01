@@ -60,6 +60,7 @@ Please see this github issue: https://github.com/IntelRealSense/realsense-ros/is
 $ roslaunch realsense2_camera rs_camera.launch align_depth:=true inital_reset:=true
 ```
 This will not get rid of the warning/errors but should allow the camera to function.
+
 2. Kill then rerun step 5.
 
 Note: the new roslaunch file will be needed to be run every time for step 4.
