@@ -63,4 +63,4 @@ This will not get rid of the warning/errors but should allow the camera to funct
 
 2. Kill then rerun step 5.
 
-Note: the new roslaunch file will be needed to be run every time for step 4.
+Note: you must use the command written here every time you do step 4
