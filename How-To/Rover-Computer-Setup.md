@@ -62,6 +62,9 @@ The symlink used to identify the drive Arduino Nano (named `drive_nano`) doesn't
 If more Arduino Nanos were to be used that don't have serial numbers to be identified by, the following links could be helpful to find workarounds:
 
 https://arduino.stackexchange.com/a/31958
+
 https://arduino.stackexchange.com/a/14668
+
 https://docs.arduino.cc/learn/programming/eeprom-guide
+
 https://playground.arduino.cc/Linux/Udev/
