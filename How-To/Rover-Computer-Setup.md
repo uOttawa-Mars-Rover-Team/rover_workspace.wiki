@@ -54,3 +54,14 @@ If everything went well you should be able to find the newly creating symlink in
 **_Note_**: The symlink for "rover drive system arduino nano" should be using ATTRS{serial} (unique to the board) rather than ATTRS{idProduct} (unique to the nano boards), we should change this ASAP.
 
 More info on creating symlinks [here](https://msadowski.github.io/linux-static-port/)
+
+### Nano Symlinks
+
+The symlink used to identify the drive Arduino Nano (named `drive_nano`) doesn't identify the Nano via the serial number. It uses `ATTRS{idProduct}`. The Arduino Nano that we have doesn't seem to have a serial number to be used for identification in the symlink. This _could_ be because it's not a genuine Arduino Nano and uses the CH340 chip, according to [this](https://arduino.stackexchange.com/questions/6617/setting-serial-number-on-ch340-usb-serial-device) stackexchange post.
+
+If more Arduino Nanos were to be used that don't have serial numbers to be identified by, the following links could be helpful to find workarounds:
+
+https://arduino.stackexchange.com/a/31958
+https://arduino.stackexchange.com/a/14668
+https://docs.arduino.cc/learn/programming/eeprom-guide
+https://playground.arduino.cc/Linux/Udev/
