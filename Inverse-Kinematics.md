@@ -10,5 +10,6 @@ Fix joints manually in simulink to isolate proper degrees of freedom
 User-defined functions for IK and FK nodes, PID controllers at each joint input
 
 ### resources:
+- https://www.ijcaonline.org/archives/volume179/number37/farman-2018-ijca-916848.pdf
 - https://www.mathworks.com/help/ros/ug/generate-a-standalone-ros-node-from-simulink.html
 - https://www.mathworks.com/help/coder/ug/cpp-code-generation.html
