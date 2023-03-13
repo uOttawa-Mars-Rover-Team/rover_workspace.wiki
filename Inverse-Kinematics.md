@@ -1,0 +1,14 @@
+##### ** page is a WIP **
+
+# Inverse Kinematics Plan
+1. 3-DOF generic model (for URC)
+2. 3-DOF planar model (for CIRC)
+3. Migrate to MoveIt/ROS2 for 2024 season
+
+Mechanical model from sm_robot simplified robotic arm assembly in GrabCAD
+Fix joints manually in simulink to isolate proper degrees of freedom
+User-defined functions for IK and FK nodes, PID controllers at each joint input
+
+### resources:
+- https://www.mathworks.com/help/ros/ug/generate-a-standalone-ros-node-from-simulink.html
+- https://www.mathworks.com/help/coder/ug/cpp-code-generation.html
