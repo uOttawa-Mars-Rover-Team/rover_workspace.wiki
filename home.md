@@ -28,6 +28,7 @@ This section has pages on standards to be used in the rover's software to make i
 This section contains all the pages that describe the software architecture and design documents specific to our software for the rover.
 
 - [Robotic Arm Software](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Robotic-Arm-Software) :: Initial software architecture diagram for the Arm.
+- [Overall Rover Software Architecture](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Overall-Rover-Software-Architecture) :: Description of the overall software architecture.
 
 ## Research
 
