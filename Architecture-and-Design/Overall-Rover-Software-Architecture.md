@@ -1,0 +1,1 @@
+This page describes the overall architecture of the rover software and how it is divided. It should be used as a guide when designed new parts of the software and updated as that software is added in.
