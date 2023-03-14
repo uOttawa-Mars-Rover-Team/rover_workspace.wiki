@@ -23,6 +23,12 @@ This section has pages on standards to be used in the rover's software to make i
 - [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
 - [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) :: What is expected of Code Reviews.
 
+## Architecture and Design
+
+This section contains all the pages that describe the software architecture and design documents specific to our software for the rover.
+
+- [Robotic Arm Software](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Robotic-Arm-Software) :: Initial software architecture diagram for the Arm.
+
 ## Research
 
 This section contains pages dedicated to research performed about the rover.
@@ -40,6 +46,7 @@ Pages with instructions on how to do a thing with the rover's software.
 - [Re Flashing the TX2](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Re-Flashing-the-TX2) :: How to flash the Jetson TX2 with Ubuntu 18.04.
 - [Rover Computer Setup](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Rover-Computer-Setup) :: How to set up the Raspberry Pi computer (our main computer) for the rover.
 - [Setup and Run RealSense D435 on VirtualBox with Rtabmap](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-RealSense-D435-on-VirtualBox-with-Rtabmap) :: Tips for connecting the RealSense D435 to VirtualBox.
+- [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
 
 ## Misc
 
