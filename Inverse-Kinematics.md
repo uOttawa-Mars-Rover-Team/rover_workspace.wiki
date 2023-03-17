@@ -9,7 +9,7 @@ Mechanical model from sm_robot simplified robotic arm assembly in GrabCAD
 Fix joints manually in simulink to isolate proper degrees of freedom
 User-defined functions for IK and FK nodes, PID controllers at each joint input
 
-Ziegler-nichols tuning, PI controllers
+Ziegler-nichols tuning, no-overshoot PID controllers
 https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method
 
 ### resources:
