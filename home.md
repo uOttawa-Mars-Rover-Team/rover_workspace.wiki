@@ -54,3 +54,4 @@ Pages with instructions on how to do a thing with the rover's software.
 Random pages that don't fit into any of the categories above.
 
 - [Gazebo + RTAB-Map Demo](https://gitlab.com/uorover/rover_workspace/-/wikis/Misc/Gazebo---RTAB-Map-Demo) :: How to run a demo Gazebo world.
+- [Inverse Kinematics](https://gitlab.com/uorover/rover_workspace/-/wikis/Inverse-Kinematics) :: Home for inverse kinematics planning and development.
