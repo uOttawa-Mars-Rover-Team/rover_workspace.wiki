@@ -16,3 +16,4 @@ https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method
 - https://www.ijcaonline.org/archives/volume179/number37/farman-2018-ijca-916848.pdf
 - https://www.mathworks.com/help/ros/ug/generate-a-standalone-ros-node-from-simulink.html
 - https://www.mathworks.com/help/coder/ug/cpp-code-generation.html
+- https://cdn.shopify.com/s/files/1/0615/2193/files/how-to-use-an-arduino-with-firgelli-optical-feedback-premium-linear-actuator.pdf?88030
