@@ -13,3 +13,5 @@ If a node needs to connect to a particular piece of hardware or a sensor, then i
 ## Component Diagram
 
 __TODO__
+
+![image](uploads/55bacbdc53ddc3c57392d1f946dc838c/image.png)
