@@ -19,10 +19,10 @@ If you run into an error similar to `YourUser is not in the sudoers file. This i
 [Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
 
 # Install ROS2 Humble
-[Instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html).
+[Instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Follow instructions from "Set locale" up to and including "Environment setup".
 
 **Notes:**
 * Hit `Y` or `enter` if prompted throughout installation.
 * For the commands in the green fields, copy each line individually.
-* For "Install ROS2 Packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while.
+* For "Install ROS 2 packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while.
 
