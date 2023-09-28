@@ -1,0 +1,28 @@
+# Set up an Ubuntu 22.04 Virtual Machine (VM)
+
+1. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads). Choose the applicable package from VirtualBox 7.0.10 platform packages.
+2. Follow [this guide](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview) to set up an Ubuntu 22.04 VM.
+
+**Notes:**
+* Downloading the Ubuntu image takes a while.
+* Set up the VM exactly like suggested by the instructions, but provide 4GB (4096 MB) of RAM if your host machine (your computer) has 8GB.
+* For your convenience (when you are running your VM post-install)
+  * Enable copy paste on the VM: Devices > Shared Clipboard > Bidirectional
+  * Enable drag & drop on the VM: Devices > Drag and Drop > Bidirectional
+
+**Troubleshooting:**
+If you run into an error similar to `YourUser is not in the sudoers file. This incident will be reported.`
+* Nothing is being reported don't worry
+* Follow the solution (1st answer) [here](https://superuser.com/questions/1623376/how-can-i-make-my-own-account-a-sudoers-on-virtualbox). After running the adduser command you can hit `Ctrl + D` and then `enter` to resume normal boot.
+
+# Install Git
+[Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
+
+# Install ROS2 Humble
+[Instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html).
+
+**Notes:**
+* Hit `Y` or `enter` if prompted throughout installation.
+* For the commands in the green fields, copy each line individually.
+* For "Install ROS2 Packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while.
+
