@@ -15,14 +15,24 @@ If you run into an error similar to `YourUser is not in the sudoers file. This i
 * Nothing is being reported don't worry
 * Follow the solution (1st answer) [here](https://superuser.com/questions/1623376/how-can-i-make-my-own-account-a-sudoers-on-virtualbox). After running the adduser command you can hit `Ctrl + D` and then `enter` to resume normal boot.
 
-# Install Git
-[Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
-
 # Install ROS2 Humble
-[Instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Follow instructions from "Set locale" up to and including "Environment setup".
+[Instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Follow instructions from "Setup Sources" up to and including "Environment setup".
 
 **Notes:**
 * Hit `Y` or `enter` if prompted throughout installation.
 * For the commands in the green fields, copy each line individually.
-* For "Install ROS 2 packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while.
+* For "Install ROS 2 packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while. Then install the dev tools (`sudo apt install ros-dev-tools`).
 
+# Install Git
+[Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
+
+# Clone the uORover repository
+Clone the repo to your home directory: `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git`
+
+# Run supporting installations
+* Install the pip package management system: run `sudo apt install python3-pip`
+* Install colcon: run `sudo apt install python3-colcon-common-extensions`
+* Install node.js
+   * Use option 2 from [these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04).
+   * Use version 18.17.0, npm 9.6.7
+   * run `sudo apt autoremove` if necessary
