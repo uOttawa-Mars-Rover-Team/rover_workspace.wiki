@@ -15,11 +15,12 @@ For Windows users, follow the instructions below. For MacOS users, see the [Mac 
   * Enable drag & drop on the VM: Devices > Drag and Drop > Bidirectional
 
 **Troubleshooting:**
-If you run into an error similar to `YourUser is not in the sudoers file. This incident will be reported.`
+
+For the error "YourUser is not in the sudoers file. This incident will be reported."
 * Nothing is being reported don't worry
 * Follow the solution (1st answer) [here](https://superuser.com/questions/1623376/how-can-i-make-my-own-account-a-sudoers-on-virtualbox). After running the adduser command you can hit `Ctrl + D` and then `enter` to resume normal boot.
 
-Package upgrade issue with the following message: "The following security updates require Ubuntu Pro with 'esm-infra' enabled:"
+For a package upgrade issue with the following message: "The following security updates require Ubuntu Pro with 'esm-infra' enabled:"
 * See the answers [here](https://askubuntu.com/questions/1452299/im-getting-the-message-the-following-security-updates-require-ubuntu-pro-with)
 
 # 2. Install ROS2 Humble
