@@ -23,32 +23,13 @@ For the error "YourUser is not in the sudoers file. This incident will be report
 For a package upgrade issue with the following message: "The following security updates require Ubuntu Pro with 'esm-infra' enabled:"
 * See the answers [here](https://askubuntu.com/questions/1452299/im-getting-the-message-the-following-security-updates-require-ubuntu-pro-with)
 
-# 2. Install ROS2 Humble
-From this step onwards, run commands and install on your Ubuntu 22.04 VM.
-
-[ROS2 Humble install instructions here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Follow instructions from "Setup Sources" up to and including "Environment setup".
-
-**Notes:**
-* Hit `Y` or `enter` if prompted throughout installation.
-* For the commands in the green fields, copy each line individually.
-* For "Install ROS 2 packages", choose Desktop Install (`sudo apt install ros-humble-desktop`). This part takes a while. Then install the dev tools (`sudo apt install ros-dev-tools`).
-
-# 3. Install Git
+# 2. Install Git
 [Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
 
-# 4. Clone the uORover repository
+# 3. Clone the uORover repository
 Clone the repo to your home directory:
-1. `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git`
+1. `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git` Clone the project repo to the home directory.
 2. `cd rover_workspace`
-3. `git checkout ros2-testing`
+3. `git checkout ros2-testing` Switch to the ros2-testing branch for the ROS2 version of our project.
 4. `cd scripts`
-5. `./full_setup.sh`
-
-# 5. Run supporting installations
-* Install the pip package management system: run `sudo apt install python3-pip`
-* Install colcon: run `sudo apt install python3-colcon-common-extensions`
-* Install node.js
-   * Use option 2 from [these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04).
-   * Use version 18.17.0, npm 9.6.7 (not strictly necessary)
-   * Run `sudo apt autoremove` if necessary
-   * See node.js additional distribution & install details [here](https://github.com/nodesource/distributions/blob/master/README.md#ubuntu-versions) under Debian and Ubuntu based distribution > Installation Instructions. If you follow these install instructions, set NODE_MAJOR=18.
+5. `./full_setup.sh` Run the setup script that installs ROS2 Humble & supporting packages (pip package management, colcon, node.js for the dashboard), then builds the project using colcon.
