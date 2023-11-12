@@ -37,7 +37,12 @@ From this step onwards, run commands and install on your Ubuntu 22.04 VM.
 [Instructions here](https://www.atlassian.com/git/tutorials/install-git#linux). Follow the 3 steps under "Debian/Ubuntu (apt-get)". Hit `Y` or `enter` if prompted throughout installation.
 
 # 4. Clone the uORover repository
-Clone the repo to your home directory: `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git`
+Clone the repo to your home directory:
+1. `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git`
+2. `cd rover_workspace`
+3. `git checkout ros2-testing`
+4. cd scripts
+5. ./full_setup.sh
 
 # 5. Run supporting installations
 * Install the pip package management system: run `sudo apt install python3-pip`
