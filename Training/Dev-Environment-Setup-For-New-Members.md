@@ -41,8 +41,8 @@ Clone the repo to your home directory:
 1. `cd ~ && git clone https://gitlab.com/uorover/rover_workspace.git`
 2. `cd rover_workspace`
 3. `git checkout ros2-testing`
-4. cd scripts
-5. ./full_setup.sh
+4. `cd scripts`
+5. `./full_setup.sh`
 
 # 5. Run supporting installations
 * Install the pip package management system: run `sudo apt install python3-pip`
