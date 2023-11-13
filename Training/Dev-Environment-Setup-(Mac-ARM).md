@@ -12,7 +12,7 @@ This applies to any mac computer with the following processors:
 
 # **TLDR**
 
-TLDR: Install Ubuntu 22.04 Server for ARM using UTM. Come back if you have any issues for troubleshooting. Make sure to set the display as console-only to be able to go through the install.
+TLDR: Install Ubuntu 22.04 Desktop for ARM using UTM. Come back if you have any issues for troubleshooting. Make sure to set the display as console-only to be able to go through the install.
 
 ## Intro:
 
@@ -26,12 +26,12 @@ In order to host the VM you can use multiple pieces of software, such as Paralle
 
 You can download UTM here: https://mac.getutm.app or get it on the [Mac App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817).
 
-OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be found here: https://cdimage.ubuntu.com/releases/22.04/release/. The server version is the only ones which supports the ARM architecture. This means you will have to complete your initial setup using terminal instead of a GUI. Not to worry, we will go through installing the GUI later.
+OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) 64-bit ARM Desktop Image. The ISO can be found here: https://cdimage.ubuntu.com/jammy/daily-live/current/. 
 
 ### VM installation instructions
 
  1. Download and install UTM.
- 2. Download the Ubuntu 22.04 Server Arm .ISO
+ 2. Download the Ubuntu 22.04 Desktop Arm .ISO
  3. Open UTM and select **Create a New Virtual Machine**.
  4. In the Start page, select **Virtualize** to continue.
  5. In the **Operating System** page, select **Linux**.
@@ -46,7 +46,7 @@ OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be f
 ### VM Initial Configuration
 
  1. Select your VM and click on the Play button to start it.
- 2. The GNU Grub window will appear, Select Install Ubuntu Server and click Enter to continue.
+ 2. The GNU Grub window will appear, Select Install Ubuntu Desktop and click Enter to continue.
  3. Select language
  4. Select location
  5. Select the Keyboard you prefer in the Configure the Keyboard screen.
@@ -58,7 +58,7 @@ OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be f
 11. Select the correct timezone in the Configure the Clock page. Click on continue to move forward.
 12. Select your preferred Partition disks. I personally chose the Guided – use entire disk and setup LVM option. Click on Enter to continue. When asked to format the drive, select Yes and when asked about the LVM, select Yes. Click on continue and Yes where needed.
 13. After the last Continue in the Partition disks section, the system will start installing itself.
-14. Once this finishes, you will be prompted with the Configure the package manager screem, click on continue. This will continue the configuration process.
+14. Once this finishes, you will be prompted with the Configure the package manager screen, click on continue. This will continue the configuration process.
 15. Configure tasksel. You can pick whichever option you prefer, but I recommend selecting Install security Updates automatically.
 16. In the Software Selection screen, you do not need to select any software. Click on continue to go forward. Click on enter to continue. You will see another loading bar, you can continue once it finishes.
 17. The Finish the installation screen will appear. Be sure to eject your virtual CD-ROM before continuing. This can be done by selecting the CD icon in the upper right-hand corner of your screen. Click on that icon, select the ISO and click Eject. You can then Click Continue in the installer.
@@ -66,18 +66,12 @@ OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be f
 ### Set up rover project software & repository:
 To set up our project, see steps 2 and 3 from [the Windows setup guide](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) as they are steps to be done within the VM and are therefore the same.
 
-## Troubleshooting:
-* For network issues within the VM, set UTM to bridged mode rather than shared mode.
-
 ### GUI Configuration
 
-To get the Ubuntu-desktop interface, see the top response in [this link](https://askubuntu.com/questions/53822/how-do-you-run-ubuntu-server-with-a-gui).
+If you have Ubuntu server rather than desktop, you can get the Ubuntu-desktop interface by following the top response in [this link](https://askubuntu.com/questions/53822/how-do-you-run-ubuntu-server-with-a-gui).
 
 For other Ubuntu GUI options, see [this blog](https://cloudzy.com/blog/how-to-install-gui-on-ubuntu-server/) containing GUI comparisons and installation steps, as well as some background info on Ubuntu Server version.
 
-## Important details
-
-*  Most important part of this process, is the use of the ARM version of Ubuntu as this enables the best performance (the only arm version of Ubuntu 22.04 is the server one)
-* Since the server version is the one installed, there is no GUI out of the box. This means completing the install through the console and installing the GUI at a later point.
-* Make sure you get the ARM version of the Server .ISO, the x86 version will not work.
+### Troubleshooting:
+* For network issues within the VM, set UTM bridged mode rather than shared mode.
 * If you have any questions, feel free to Contact Olivier Caron by MS teams or email at ocaro009@uottawa.ca
