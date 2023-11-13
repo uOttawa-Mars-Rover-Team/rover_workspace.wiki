@@ -10,8 +10,8 @@ Listed below are the pages available on this wiki.
 
 This section is meant to help new team members get up to speed on the systems used in the software of the rover.
 
-- [Dev Environment Setup for New Members](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-For-New-Members) :: New Members please start here.
-- [Rover Environment Setup for Mac ARM users ](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Rover-Environment-Setup-for-Mac-ARM-users):: Instructions on how to setup your rover environment on ARM MacOS computers.
+- [Dev Environment Setup (Windows)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) :: New members please start here.
+- [Dev Environment Setup (Mac ARM)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Mac-ARM)):: New member instructions for Mac
 - [ROS Cheat Sheet](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS-Cheat-Sheet) :: A quick reference page of ROS commands after reviewing the tutorials.
 - [Git & Gitlab Crash Course](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Git-&-Gitlab-Crash-Course) :: A quick refresher for those with previous Git or Github experience.
 
