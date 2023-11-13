@@ -1,4 +1,4 @@
-**This tutorial / wiki article applies to any user using an apple computer with MacOS and an ARM cpu**
+**This tutorial / wiki article applies to any user using an apple computer with MacOS and an ARM CPU**
 
 This applies to any mac computer with the following processors:
 
@@ -16,17 +16,17 @@ TLDR: Install Ubuntu 22.04 Server for ARM using UTM. Come back if you have any i
 
 ## Intro:
 
-There are multiple ways to setup your environment. Some of the main ways include : Dual-boot, emulation and, using a virtual machine (VM). I recommend the ladder. Assuming your computer permits it, using a virtual machine is the way to go since it permits you to use your normal computer at the same time instead of needed to transfer all of the files you will need.
+There are multiple ways to setup your environment. Some of the main ways include: Dual-boot, emulation and, using a virtual machine (VM). The latter is recommended since it permits you to use your normal computer at the same time instead of needing to transfer all of the files you will need.
 
 Emulation is also a possible solution since it permits your computer to emulate x86 code on its ARM CPU. The major downside to this is the serious performance dip which will occur. Most of the emulators do not offer the same performance level as Rosetta 2.
 
 ## VM setup:
 
- In order to host the VM you can use multiple pieces of software, such as Parallels and UTM. I personally recommend UTM since it is free to download and it does offer emulation if you ever need it. 
+In order to host the VM you can use multiple pieces of software, such as Parallels and UTM. UTM is recommended as it is free to download and it offers emulation if needed. 
 
 You can download UTM here: https://mac.getutm.app or get it on the [Mac App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817).
 
-OS: I recommend using Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be found here: https://cdimage.ubuntu.com/releases/22.04/release/. The server version is the only ones which supports the ARM architecture. This means you will have to complete your initial setup using terminal instead of a GUI. Not to worry, we will go through installing the GUI later.
+OS: Use Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. The ISO can be found here: https://cdimage.ubuntu.com/releases/22.04/release/. The server version is the only ones which supports the ARM architecture. This means you will have to complete your initial setup using terminal instead of a GUI. Not to worry, we will go through installing the GUI later.
 
 ### VM installation instructions
 
@@ -63,15 +63,17 @@ OS: I recommend using Ubuntu 22.04.3 LTS (Jammy Jellyfish) Server 64-bit ARM. Th
 16. In the Software Selection screen, you do not need to select any software. Click on continue to go forward. Click on enter to continue. You will see another loading bar, you can continue once it finishes.
 17. The Finish the installation screen will appear. Be sure to eject your virtual CD-ROM before continuing. This can be done by selecting the CD icon in the upper right-hand corner of your screen. Click on that icon, select the ISO and click Eject. You can then Click Continue in the installer.
 
+### Set up rover project software & repository:
+To set up our project, see steps 2 and 3 from [the Windows setup guide](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) as they are steps to be done within the VM and are therefore the same.
+
+## Troubleshooting:
+* For network issues within the VM, set UTM to bridged mode rather than shared mode.
+
 ### GUI Configuration
 
 To get the Ubuntu-desktop interface, see the top response in [this link](https://askubuntu.com/questions/53822/how-do-you-run-ubuntu-server-with-a-gui).
 
 For other Ubuntu GUI options, see [this blog](https://cloudzy.com/blog/how-to-install-gui-on-ubuntu-server/) containing GUI comparisons and installation steps, as well as some background info on Ubuntu Server version.
-
-### Network Configuration
-
-Coming soon.
 
 ## Important details
 
