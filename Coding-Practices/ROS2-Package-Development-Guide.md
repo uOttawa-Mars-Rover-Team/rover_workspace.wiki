@@ -80,11 +80,11 @@ ROS has built-in message types, such as the `Twist` [message](https://docs.ros2.
 
 But what if one wants to create a custom message type? Or even a custom service or action type?
 
-For the UORover workspace/repo., we store our custom interface definitions within the `general_interfaces` package (in `src/general_interfaces/`). Look over this if necessary for an example of custom interface definitions.
-
 This CAN be done. The custom message/service/action definition is called an "interface". Custom interface definitions should be contained within an `ament_cmake` (C++) package (to my understanding, they can't be contained within a `ament_python` package).
 
-Instructions on how to do so can be found at:
+For the UORover workspace/repo., we store our custom interface definitions within the `general_interfaces` package (in `src/general_interfaces/`). Look over this if necessary for an example of custom interface definitions.
+
+Instructions on how to create custom interfaces can be found at:
 
 - https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Custom-ROS2-Interfaces.html
 - https://docs.ros.org/en/iron/Tutorials/Beginner-Client-Libraries/Single-Package-Define-And-Use-Interface.html
