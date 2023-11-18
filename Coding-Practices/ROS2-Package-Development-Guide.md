@@ -24,6 +24,8 @@ The dependencies for a ROS package can be listed in its `package.xml` file. Doin
 
 When developing packages within the UORover repo, make sure to list your dependencies within the `package.xml` file. If this isn't done then we may have to waste time finding/fixing uninstalled dependencies when using a package that you wrote.
 
+A package's dependencies can be installed using `rosdep` ([docs](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)) (instructions to install dependencies are listed in the "Common Commands" section), allowing for usage of or development on the package.
+
 ### Where?
 
 Package dependencies go within a ROS package's `package.xml` file. This file should have been created when the package was created (using the commands listed below in the "Common Commands" section).
