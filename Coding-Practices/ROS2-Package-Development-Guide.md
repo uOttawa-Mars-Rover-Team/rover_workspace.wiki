@@ -26,7 +26,7 @@ When developing packages within the UORover repo, make sure to list your depende
 
 ### Where?
 
-Package dependencies go within a ROS package's `package.xml` file. This file should have been created when the package was created (using the commands listed below).
+Package dependencies go within a ROS package's `package.xml` file. This file should have been created when the package was created (using the commands listed below in the "Common Commands" section).
 
 They can be listed within opening and closing `<depend>`, `<test_depend>`, `<exec_depend>`, `<build_depend>` or `<build_export_depend>` tags, depending on their use-case.
 
@@ -68,9 +68,28 @@ To my understanding, base system dependencies are more general system packages (
 
 **NOTE:** _Try_ not to duplicate dependencies. For example if working on a project using both the `cv_bridge` package and the Python Numpy library, you don't need to list both in the package.xml, since `cv_bridge` already depends on Numpy, as seen [here](https://github.com/ros-perception/vision_opencv/blob/f2fa8b50f46ea0cda82e60b3c538d14e057199ca/cv_bridge/package.xml#L26).
 
-#### Adding new dependencies
+### Adding new dependencies
 
 If your package depends a Python or base system dependency that is not listed in either the rosdep `base.yaml` or `python.yaml`, then you can create a PR to the [rosdistro repo](https://github.com/ros/rosdistro/) to have it listed.
+
+## Custom Interface Definitions
+
+ROS has built-in message types, such as the `Twist` [message](https://docs.ros2.org/foxy/api/geometry_msgs/msg/Twist.html), and the `String` [message](https://docs.ros2.org/foxy/api/std_msgs/msg/String.html). These may be published and subscribed to by nodes.
+
+But what if one wants to create a custom message type? Or even a custom service or action type?
+
+For the UORover workspace/repo., we store our custom interface definitions within the `general_interfaces` package (in `src/general_interfaces/`). Look over this if necessary for an example of custom interface definitions.
+
+This CAN be done. The custom message/service/action definition is called an "interface". Custom interface definitions should be contained within an `ament_cmake` (C++) package (to my understanding, they can't be contained within a `ament_python` package).
+
+Instructions on how to do so can be found at:
+
+- https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Custom-ROS2-Interfaces.html
+- https://docs.ros.org/en/iron/Tutorials/Beginner-Client-Libraries/Single-Package-Define-And-Use-Interface.html
+
+### Best Practices
+
+If you would like to create a new message/service/action definition to be used in a certain package, please add it to the `general_interfaces` package, which is meant solely to store custom interface definitions. Please use the `general_interfaces` package EVEN IF the package you're working on is a `ament_cmake` (C++) package and you feel as though it can be added within the package itself. We'd like for all the interface definitions to be within 1 package (to possibly make the dependency graph easier).
 
 # Common Commands
 
