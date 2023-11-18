@@ -4,7 +4,7 @@ This tutorial/doc. was written for ROS2 Humble specifically, but it may be appli
 
 Additionally, the content of this document is just based on my existing knowledge. It may be wrong in some places, or there may be typos. If you find an error feel free to correct it.
 
-# What is a ROS package?
+# What Is a ROS Package?
 
 A ROS package allows one to organize related ROS nodes, launch files and resources into a single unit, which is called a "package". These packages usually contain the following: source code, a list of dependencies (which may include other ROS packages and/or source code dependencies (e.g. a specific Python library, etc.)), author information, a description, etc.
 
@@ -32,7 +32,7 @@ They can be listed within opening and closing `<depend>`, `<test_depend>`, `<exe
 
 If you're not sure which tag to use (e.g. `<depend>` vs. `<exec_depend>`), just use `<depend>`.
 
-### What to list?
+### What to List?
 
 Package dependencies may include other ROS packages (e.g. `teleop_twist_joy`), or source code dependencies (e.g. OpenCV).
 
@@ -62,13 +62,13 @@ For example, if one wanted to list the Python Numpy library as a dependency with
 
 You only need to include the `python3-numpy` in this example, not any of the OS specific names (e.g. `dev-python/numpy` for Gentoo), even if you're developing on that OS.
 
-#### Base system dependencies
+#### Base System Dependencies
 
 To my understanding, base system dependencies are more general system packages (i.e. packages you would usually install with `sudo apt install` on Ubuntu, for example). Similar to the Python dependency list, a list of these dependencies can be found at: https://github.com/ros/rosdistro/blob/master/rosdep/base.yaml
 
 **NOTE:** _Try_ not to duplicate dependencies. For example if working on a project using both the `cv_bridge` package and the Python Numpy library, you don't need to list both in the package.xml, since `cv_bridge` already depends on Numpy, as seen [here](https://github.com/ros-perception/vision_opencv/blob/f2fa8b50f46ea0cda82e60b3c538d14e057199ca/cv_bridge/package.xml#L26).
 
-### Adding new dependencies
+### Adding New Dependencies
 
 If your package depends a Python or base system dependency that is not listed in either the rosdep `base.yaml` or `python.yaml`, then you can create a PR to the [rosdistro repo](https://github.com/ros/rosdistro/) to have it listed.
 
@@ -109,7 +109,7 @@ In the `src/` folder of the workspace (which stores multiple ROS packages), run 
 ros2 pkg create <pkg-name> --dependencies [deps] --build-type ament_cmake
 ```
 
-## Install dependencies for all ROS packages
+## Install Dependencies for All ROS Packages
 
 In the root directory of the UORover repo, run the following:
 
@@ -117,7 +117,7 @@ In the root directory of the UORover repo, run the following:
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
-## Simulate dependency installation for all ROS packages
+## Simulate Dependency Installation for All ROS Packages
 
 Add the `-s` flag to rosdep install to simulate the installation, allowing you to see the dependencies that will be installed without actually installing them.
 
