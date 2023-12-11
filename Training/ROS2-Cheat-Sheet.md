@@ -33,13 +33,9 @@ Make sure your package is built, then:<br>
 >This command prints all messages sent to the given topic.
 
 ### Listing Available Packages
-`rospack list`
+`ros2 pkg list`
 >This command will list all packages ROS is aware of.
 
-### Change to a Package's Directory
-`roscd <package_name>`
->This command acts like `cd` except for ROS packages.
-
 ### Running from a Roslaunch File
-`roslaunch <package_name> <launch_filename>.launch`
->This command runs all nodes configured to run from a roslaunch file. A roslaunch filename will end in `.launch`, so `test.launch` for example. Roslaunch makes it easy to run multiple nodes at once.
+`ros2 launch <package_name> <launch_filename>`
+>This command runs all nodes configured to run from a roslaunch file. A roslaunch filename can end in `.py`, so `test.py` for example. Roslaunch makes it easy to run multiple nodes at once.
