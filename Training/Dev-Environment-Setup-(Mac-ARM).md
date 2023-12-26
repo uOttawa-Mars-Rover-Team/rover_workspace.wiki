@@ -1,5 +1,7 @@
 **This tutorial / wiki article applies to any user using an apple computer with MacOS and an ARM CPU**
 
+Video tutorial: https://youtu.be/bqdc8ZWl2So?si=B_-IKn2YS8rSWvSz
+
 This applies to any mac computer with the following processors:
 
 * Apple M1
