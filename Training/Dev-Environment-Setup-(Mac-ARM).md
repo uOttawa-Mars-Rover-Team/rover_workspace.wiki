@@ -12,7 +12,7 @@ This applies to any mac computer with the following processors:
 
 **_\*\*This list is not exhaustive and the processors will change as apple continues making new M-series processors_**
 
-# **TLDR**
+## **TLDR**
 
 TLDR: Install Ubuntu 22.04 Desktop for ARM using UTM. Come back if you have any issues for troubleshooting. Make sure to set the display as console-only to be able to go through the install.
 
