@@ -1,9 +1,5 @@
 Welcome to the uOttawa Mars Rover Wiki.
 
-# Pages
-
-Listed below are the pages available on this wiki.
-
 **Competition Guidelines** can be found on [this page](https://gitlab.com/uorover/rover_workspace/-/wikis/Competition-Guidelines).
 
 ## Training
@@ -30,6 +26,12 @@ This section contains all the pages that describe the software architecture and 
 - [Robotic Arm Software](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Robotic-Arm-Software) :: Initial software architecture diagram for the Arm.
 - [Overall Rover Software Architecture](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Overall-Rover-Software-Architecture) :: Description of the overall software architecture.
 
+## How-to Guides
+
+- [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
+- [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
+- [PTP Communications Configurations](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/PTP-Communications-Configurations) :: Has the configurations for our comm system radios.
+
 ## Research
 
 This section contains pages dedicated to research performed about the rover.
@@ -37,21 +39,15 @@ This section contains pages dedicated to research performed about the rover.
 - [GPS for Rover](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/GPS-for-Rover) :: All about the options considered for the rover's GPS.
 - [ROS Versions](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/ROS-Versions) :: Comparing the different ROS versions.
 
-## How To
+## ROS1 Pages (Legacy)
 
-Pages with instructions on how to do a thing with the rover's software.
-
-- [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
-- [PTP Communications Configurations](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/PTP-Communications-Configurations) :: Has the configurations for our comm system radios.
 - [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
 - [Re Flashing the TX2](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Re-Flashing-the-TX2) :: How to flash the Jetson TX2 with Ubuntu 18.04.
 - [Rover Computer Setup](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Rover-Computer-Setup) :: How to set up the Raspberry Pi computer (our main computer) for the rover.
 - [Setup and Run RealSense D435 on VirtualBox with Rtabmap](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-RealSense-D435-on-VirtualBox-with-Rtabmap) :: Tips for connecting the RealSense D435 to VirtualBox.
-- [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
 
 ## Misc
 
 Random pages that don't fit into any of the categories above.
 
-- [Gazebo + RTAB-Map Demo](https://gitlab.com/uorover/rover_workspace/-/wikis/Misc/Gazebo---RTAB-Map-Demo) :: How to run a demo Gazebo world.
 - [Inverse Kinematics](https://gitlab.com/uorover/rover_workspace/-/wikis/Inverse-Kinematics) :: Home for inverse kinematics planning and development.
