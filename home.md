@@ -8,7 +8,7 @@ This section is meant to help new team members get up to speed on the systems us
 
 - [Dev Environment Setup (Windows)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) :: New members please start here.
 - [Dev Environment Setup (Mac ARM)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Mac-ARM)):: New member instructions for Mac
-- [ROS2 Cheat Sheet](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS2-Cheat-Sheet) :: A quick reference page of ROS2 commands after reviewing the tutorials.
+- (TODO) [ROS2 Cheat Sheet](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS2-Cheat-Sheet) :: A quick reference page of ROS2 commands after reviewing the tutorials.
 - [Git & Gitlab Crash Course](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Git-&-Gitlab-Crash-Course) :: A quick refresher for those with previous Git or Github experience.
 
 ## Coding Practices
@@ -16,8 +16,8 @@ This section is meant to help new team members get up to speed on the systems us
 This section has pages on standards to be used in the rover's software to make it easy to transition work between members.
 
 - [ROS Package README Standard](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/ROS-Package-README-Standard) :: The standard README.md file part of every ROS package in the rover's software.
-- [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
-- [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) :: What is expected of Code Reviews.
+- (TODO) [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
+- (TODO) [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) :: What is expected of Code Reviews.
 
 ## Architecture and Design
 
@@ -28,19 +28,19 @@ This section contains all the pages that describe the software architecture and 
 
 ## How-to Guides
 
-- [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
-- [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
-- [PTP Communications Configurations](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/PTP-Communications-Configurations) :: Has the configurations for our comm system radios.
+- (TODO) [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
+- (TODO) [Joystick Setup for ROS](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Joystick-Setup-for-ROS) :: How to setup the Joystick node with a controller.
+- (TODO) [PTP Communications Configurations](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/PTP-Communications-Configurations) :: Has the configurations for our comm system radios.
 
 ## Research
 
 This section contains pages dedicated to research performed about the rover.
 
 - [GPS for Rover](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/GPS-for-Rover) :: All about the options considered for the rover's GPS.
-- [ROS Versions](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/ROS-Versions) :: Comparing the different ROS versions.
 
 ## ROS1 Pages (Legacy)
 
+- [ROS Versions](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/ROS-Versions) :: Comparing the different ROS versions.
 - [ROS Networking for Multiple PC's](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/ROS-Networking-for-Multiple-PC's) :: How to communicate between ROS nodes across a network.
 - [Re Flashing the TX2](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Re-Flashing-the-TX2) :: How to flash the Jetson TX2 with Ubuntu 18.04.
 - [Rover Computer Setup](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Rover-Computer-Setup) :: How to set up the Raspberry Pi computer (our main computer) for the rover.
