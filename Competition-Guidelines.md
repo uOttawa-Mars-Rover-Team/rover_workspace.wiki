@@ -2,6 +2,8 @@ Here are the links to the most recent University Rover Challenge (URC) and Canad
 
 CIRC 2024:
 
+[Competition Tasks](https://circ.cstag.ca/2024/tasks/)
+
 [Requirements and Guidelines](https://circ.cstag.ca/2024/rules/)
 
 [Safety Guidelines](https://circ.cstag.ca/2024/rules/#safety-guidelines)
