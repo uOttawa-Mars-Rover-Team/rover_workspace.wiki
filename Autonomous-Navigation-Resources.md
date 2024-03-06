@@ -6,8 +6,25 @@ The goal of autonomous navigation is for the rover to drive from any starting po
 - **IMU - Inertial Measurement Unit:** Reports the orientation of the rover based on its acceleration (such as turning or being pushed) in different directions. Key measurements are Roll, Pitch, and Yaw.
 - **LiDAR - Light Detection and Ranging:** The LiDAR works by sending out laser beams and having them bounce off of objects back into the sensor. Based on how long it takes beams to return, the LiDAR calculates the distance of each object. We use a 3D LiDAR that has beams angled both up and down so that when it spins, the device can detect things in 360 degrees.
 
+## Installs ##
+Package installations to set up for autonomous development. To be expanded!
+
+`sudo apt update`
+
+Nav2 main and turtlebot demo:
+
+`sudo apt install ros2-humble-navigation2 ros2-humble-nav2-bringup ros2-humble-turtlebot3`
+
+ros2_control:
+
+`sudo apt install sudo apt install ros-humble-ros2-control ros-humble-ros2-controllers ros-humble-gazebo-ros2-control`
+
+robot_localization:
+
+`sudo apt install ros-humble-robot-localization`
+
 ## Helpful Nav2 Documentation: ##
-A great place to learn more is the Navigation2 docs, which explain different concepts and features of autonomous systems, along with some tutorials to get a basic robot up and running on its autonomy software. Note that the lists below are to be expanded on in the future.
+A great place to learn more is the Navigation2 docs, which explain different concepts and features of autonomous systems, along with some tutorials to get a basic robot up and running on its autonomy software. To be expanded!
 
 ### Concepts ###
 - [General Navigavtion2 Concepts](https://navigation.ros.org/concepts/index.html)
