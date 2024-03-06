@@ -1,6 +1,6 @@
 ## Overview ##
 
-The goal of autonomous navigation is for the rover to drive from any starting point to a given destination (GPS coordinates) by itself without any manual operation. Specific autonomy objectives can be found in <link>. Ground autonomy will be accomplished using the following tools:
+The goal of autonomous navigation is for the rover to drive from any starting point to a given destination (GPS coordinates) by itself without any manual operation. Specific autonomy objectives can be found under [Competition Guidelines](https://gitlab.com/uorover/rover_workspace/-/wikis/Competition-Guidelines). Ground autonomy will be accomplished using the following tools:
 - **Software - the Nav2 framework:** This is a powerful set of packages (running together with standard ROS2) that contain pre-made executables for improving sensor precision, mapping surroundings, planning a path to take, and more.
 - **GPS - Global Positioning System:** Connects to satellites to retrieve a coordinate position of the rover on Earth. Key measurements are latitude and longitude. More decimal places mean more precision. Example coordinate: 45.420311570815144, -75.68070461051174. Copy into Google Maps and see where it lands!
 - **IMU - Inertial Measurement Unit:** Reports the orientation of the rover based on its acceleration (such as turning or being pushed) in different directions. Key measurements are Roll, Pitch, and Yaw.
