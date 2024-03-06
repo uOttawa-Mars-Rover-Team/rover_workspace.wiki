@@ -27,7 +27,7 @@ robot_localization:
 A great place to learn more is the Navigation2 docs, which explain different concepts and features of autonomous systems, along with some tutorials to get a basic robot up and running on its autonomy software. To be expanded!
 
 ### Concepts ###
-- [General Navigavtion2 Concepts](https://navigation.ros.org/concepts/index.html)
+- [General Navigation2 Concepts](https://navigation.ros.org/concepts/index.html)
 - [GPS](https://navigation.ros.org/tutorials/docs/navigation2_with_gps.html)
 
 ### Tutorials ###
