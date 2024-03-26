@@ -13,7 +13,7 @@ Package installations to set up for autonomous development. To be expanded!
 
 Nav2 main and turtlebot demo:
 
-`sudo apt install ros2-humble-navigation2 ros2-humble-nav2-bringup ros2-humble-turtlebot3`
+`sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-turtlebot3`
 
 ros2_control:
 
