@@ -3,7 +3,7 @@
 For Windows users, follow the instructions below. For MacOS users, see the [Mac ARM setup wiki](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Mac-ARM)) to set up your VM, then return here to continue steps 2 and onwards on your new VM.
 
 1. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads). Choose the latest package.
-2. Follow [this guide](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview) to set up an Ubuntu 22.04 VM. The ISO can be found [here](https://ubuntu.com/download/desktop) (choose Ubuntu 22.04.3 LTS). 
+2. Follow [this guide](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview) to set up an Ubuntu 22.04 VM. The ISO can be found [here](https://releases.ubuntu.com/jammy/) (choose Desktop image). 
 
 **Notes:**
 * Downloading the Ubuntu image takes a while.
