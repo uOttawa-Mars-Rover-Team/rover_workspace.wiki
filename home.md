@@ -8,7 +8,8 @@ This section is meant to help new team members get up to speed on the systems us
 
 - [Dev Environment Setup (Windows)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) :: New members please start here.
 - [Dev Environment Setup (Mac ARM)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Mac-ARM)) :: New member instructions for Mac
-- (TODO) [ROS2 Cheat Sheet](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS2-Cheat-Sheet) :: A quick reference page of ROS2 commands after reviewing the tutorials.
+- [Intro Material](https://gitlab.com/uorover/rover_workspace/-/wikis/Intro-Material) :: Basics and helpful links to learn rover software
+- [ROS2 Cheat Sheet](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/ROS2-Cheat-Sheet) :: A quick reference page of ROS2 commands after reviewing the tutorials.
 - [Git & Gitlab Crash Course](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Git-&-Gitlab-Crash-Course) :: A quick refresher for those with previous Git or Github experience.
 - [Autonomous Navigation Resources](https://gitlab.com/uorover/rover_workspace/-/wikis/Autonomous-Navigation-Resources) :: Helpful links to introduce Nav2 and autonomy concepts.
 
