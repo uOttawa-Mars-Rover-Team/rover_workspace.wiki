@@ -31,8 +31,8 @@ A great place to learn more is the Navigation2 docs, which explain different con
 - [GPS](https://docs.nav2.org/tutorials/docs/navigation2_with_gps.html)
 
 ### Tutorials ###
-- [Getting Started Guide](https://navigation.ros.org/getting_started/index.html): Initial setup and tutorial on pre-built robot simulation.
-- [First-Time Robot Setup Guide](https://navigation.ros.org/setup_guides/index.html): Intro for a custom robot that puts into practice Nav2 constructs using the Gazebo sim.
+- [Getting Started Guide](https://docs.nav2.org/getting_started/index.html): Initial setup and tutorial on pre-built robot simulation.
+- [First-Time Robot Setup Guide](https://docs.nav2.org/setup_guides/index.html): Intro for a custom robot that puts into practice Nav2 constructs using the Gazebo sim.
 
 ## Helpful YouTube Videos: ##
 The following videos are good complements to the docs to learn the basics in a visual sense. In general, check out the channels [Robotics Back-End](https://www.youtube.com/@RoboticsBackEnd) and [Articulated Robotics](https://www.youtube.com/@ArticulatedRobotics).
