@@ -4,7 +4,7 @@ The goal of autonomous navigation is for the rover to drive from any starting po
 - **Software - the Nav2 framework:** This is a powerful set of packages (running together with standard ROS2) that contain pre-made executables for improving sensor precision, mapping surroundings, planning a path to take, and more.
 - **GPS - Global Positioning System:** Connects to satellites to retrieve a coordinate position of the rover on Earth. Key measurements are latitude and longitude. More decimal places mean more precision. Example coordinate: 45.420311570815144, -75.68070461051174. Copy into Google Maps and see where it lands!
 - **IMU - Inertial Measurement Unit:** Reports the orientation of the rover based on its acceleration (such as turning or being pushed) in different directions. Key measurements are Roll, Pitch, and Yaw.
-- **LiDAR - Light Detection and Ranging:** The LiDAR works by sending out laser beams and having them bounce off of objects back into the sensor. Based on how long it takes beams to return, the LiDAR calculates the distance of each object. We use a 3D LiDAR that has beams angled both up and down so that when it spins, the device can detect things in 360 degrees.
+- **LiDAR - Light Detection and Ranging:** The LiDAR works by sending out laser beams and having them bounce off of objects back into the sensor. Based on how long it takes beams to return, the LiDAR calculates the distance of each object.
 
 ## Installs ##
 Package installations to set up for autonomous development. To be expanded!
@@ -27,8 +27,8 @@ robot_localization:
 A great place to learn more is the Navigation2 docs, which explain different concepts and features of autonomous systems, along with some tutorials to get a basic robot up and running on its autonomy software. To be expanded!
 
 ### Concepts ###
-- [General Navigation2 Concepts](https://navigation.ros.org/concepts/index.html)
-- [GPS](https://navigation.ros.org/tutorials/docs/navigation2_with_gps.html)
+- [General Navigation2 Concepts](https://docs.nav2.org/concepts/index.html)
+- [GPS](https://docs.nav2.org/tutorials/docs/navigation2_with_gps.html)
 
 ### Tutorials ###
 - [Getting Started Guide](https://navigation.ros.org/getting_started/index.html): Initial setup and tutorial on pre-built robot simulation.
