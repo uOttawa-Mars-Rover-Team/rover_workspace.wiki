@@ -1,3 +1,6 @@
+---
+title: SSH-ing Into the Jetson
+---
 This page describes how to connect your development VM to the Jetson using an Ethernet cable, to allow for SSH access. This allows for one to develop with the Jetson without needing to setup peripherals or a display output (e.g. monitor) for the Jetson.
 
 ## Assumptions
