@@ -38,6 +38,7 @@ This section contains all the pages that describe the software architecture and 
 
 This section contains pages dedicated to research performed about the rover.
 
+- [Network Upgrades](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/Network-Upgrades) :: Research on the change from 900MHz to a 2.4GHz network
 - [GPS for Rover](https://gitlab.com/uorover/rover_workspace/-/wikis/Research/GPS-for-Rover) :: All about the options considered for the rover's GPS.
 
 ## ROS1 Pages (Legacy)
