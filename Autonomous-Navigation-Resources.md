@@ -6,6 +6,13 @@ The goal of autonomous navigation is for the rover to drive from any starting po
 - **IMU - Inertial Measurement Unit:** Reports the orientation of the rover based on its acceleration (such as turning or being pushed) in different directions. Key measurements are Roll, Pitch, and Yaw.
 - **LiDAR - Light Detection and Ranging:** The LiDAR works by sending out laser beams and having them bounce off of objects back into the sensor. Based on how long it takes beams to return, the LiDAR calculates the distance of each object.
 
+## Nav2 Intro Presentation ##
+Basic Introduction to Nav2 and other autonomy concepts (Fall 2024)
+
+[PowerPoint Slides](https://uottawa.sharepoint.com/sites/uORover/Shared%20Documents/UOR25/Software/Nav2_Intro_Fall_2024.pptx?d=w2f9c0cb23ae2434b8831b47dcefa2dbd&csf=1&web=1&e=kXRvaB)
+
+[Recording](https://uottawa.sharepoint.com/sites/uORover/_layouts/15/guestaccess.aspx?share=EfTdLmZ548pFkjxuv7glO7QBJqNcHJlaBJ629-inftwvOQ&e=Q22tXH)
+
 ## Installs ##
 Package installations to set up for autonomous development. To be expanded!
 
