@@ -1,3 +1,7 @@
+# Notes
+
+(To be added)
+
 # Resources
 - Product page: https://www.sparkfun.com/products/18292
 - Datasheets:
