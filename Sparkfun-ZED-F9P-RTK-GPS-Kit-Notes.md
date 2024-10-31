@@ -1,6 +1,6 @@
 # Notes
 
-(To be added)
+- https://discuss.ardupilot.org/t/gps-status-4-in-3dr-ublox-gps-how-is-it-differential-gps/14507/3
 
 # Resources
 - Product page: https://www.sparkfun.com/products/18292
