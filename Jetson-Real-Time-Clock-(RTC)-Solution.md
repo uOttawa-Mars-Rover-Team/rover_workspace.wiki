@@ -9,8 +9,8 @@ For the battery holder, it can hold up to two CR2032 batteries in series. Howeve
 
 ![](uploads/Jetson_hardware/battery_holder.jpg)
 
->***Note**: The battery holder has "+" and "-" sign to indicate polarity. Ensure the **positive side** of the battery **faces the the "+" sign** or the negative side faces the "-" sign. The battery-shaped conductor can be placed in either slot.
+>***Note**: The battery holder has "+" and "-" sign to indicate polarity. Ensure the **positive side** of the battery **faces the "+" sign** or the negative side faces the "-" sign. The battery-shaped conductor can be placed in either slot.
 
 # Software
 
-The operating system time is synchronized using the system service "systemd-timesyncd", which is configured by default to use Ubuntu's NTP (Network Time Protocol) servers by default. Additionally, the hardware clock on the Jetson is set to match the system clock.
+The operating system time is synchronized using the system service "systemd-timesyncd", which is configured by default to use Ubuntu's NTP (Network Time Protocol) servers. Additionally, the hardware clock on the Jetson is set to match the system clock.
