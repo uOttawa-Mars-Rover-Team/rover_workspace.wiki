@@ -47,3 +47,5 @@ fix)) in comparison to the L2 and L5 bands.
 - u-center Guide: https://content.u-blox.com/sites/default/files/u-center_Userguide_UBX-13005250.pdf (or [u-center_Userguide_UBX-13005250.pdf](uploads/62452f71132e660aa836239da7782433/u-center_Userguide_UBX-13005250.pdf))
 - u-center software: https://www.u-blox.com/en/product/u-center
 - u-blox Antenna Band White Paper: https://content.u-blox.com/sites/default/files/documents/GPS-signals-migration-wp.pdf (or [GPS-signals-migration-wp.pdf](uploads/9eb58cd7c093c16ed3833f9b39a3fab0/GPS-signals-migration-wp.pdf))
+- Default/base configurations for the ZED-F9P
+  - ZED-F9P L1/L2 HPG 1.50 firmware: [zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt](uploads/c8572665cae0d90bc0826a183a91605a/zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt)
