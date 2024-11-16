@@ -47,5 +47,8 @@ fix)) in comparison to the L2 and L5 bands.
 - u-center Guide: https://content.u-blox.com/sites/default/files/u-center_Userguide_UBX-13005250.pdf (or [u-center_Userguide_UBX-13005250.pdf](uploads/62452f71132e660aa836239da7782433/u-center_Userguide_UBX-13005250.pdf))
 - u-center software: https://www.u-blox.com/en/product/u-center
 - u-blox Antenna Band White Paper: https://content.u-blox.com/sites/default/files/documents/GPS-signals-migration-wp.pdf (or [GPS-signals-migration-wp.pdf](uploads/9eb58cd7c093c16ed3833f9b39a3fab0/GPS-signals-migration-wp.pdf))
-- Default/base configurations for the ZED-F9P
-  - ZED-F9P L1/L2 HPG 1.50 firmware: [zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt](uploads/c8572665cae0d90bc0826a183a91605a/zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt)
+- Configurations for the ZED-F9P (using ZED-F9P L1/L2 HPG 1.50 firmware):
+  - Default/starting configuration (to keep as reference): [zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt](uploads/c8572665cae0d90bc0826a183a91605a/zed-f9p_l1-l2-hpg-1.50-firmware_base-config.txt)
+  - Base station configuration after setup with steps from section 3.5.8 of the older zed-f9p integration manual (with UBX msgs containing status being outputted): [base-station-config_ublox-old-manual_ubx-msgs.txt](uploads/f5fcd15441ea2ddd63818e5dbf43226a/base-station-config_ublox-old-manual_ubx-msgs.txt)
+  - Base station configuration after setup with steps from appendix section C of the latest zed-f9p integration manual: [base-station-config_ublox-new-manual.txt](uploads/d9ea340a90259d122e63c827eb5d0302/base-station-config_ublox-new-manual.txt)
+  - Rover configuration using steps from a mix of section 3.5.8 of the older zed-f9p integration manual and steps from appendix section C of the latest zed-f9p integration manual: [rover-config_both_manuals.txt](uploads/4e185f3ddb383538934f14ef4c9f9e7d/rover-config_both_manuals.txt)
