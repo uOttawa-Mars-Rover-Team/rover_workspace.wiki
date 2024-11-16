@@ -25,7 +25,7 @@ fix)) in comparison to the L2 and L5 bands.
 
 ## Misc
 
-- A `3D/DGNSS` fix likely involves the usage of [SBAS](https://en.wikipedia.org/wiki/GNSS_augmentation#Satellite-based_augmentation_system) in comparison to a `3D` fix. This improves improving fix quality, but requires specific/additional satellites to be available ([source](https://discuss.ardupilot.org/t/gps-status-4-in-3dr-ublox-gps-how-is-it-differential-gps/14507/3)).
+- A `3D/DGNSS` fix being outputted by the ZED-F9P likely means it's using [SBAS](https://en.wikipedia.org/wiki/GNSS_augmentation#Satellite-based_augmentation_system) for the fix, in comparison to a `3D` fix which likely doesn't make use of SBAS. This improves improving fix quality, but requires specific/additional satellites to be available ([source](https://discuss.ardupilot.org/t/gps-status-4-in-3dr-ublox-gps-how-is-it-differential-gps/14507/3)).
 
 # Definitions
 
