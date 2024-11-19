@@ -27,6 +27,10 @@ fix)) in comparison to the L2 and L5 bands.
 
 - A `3D/DGNSS` fix being outputted by the ZED-F9P likely means it's using [SBAS](https://en.wikipedia.org/wiki/GNSS_augmentation#Satellite-based_augmentation_system) for the fix, in comparison to a `3D` fix which likely doesn't make use of SBAS. This improves improving fix quality, but requires specific/additional satellites to be available ([source](https://discuss.ardupilot.org/t/gps-status-4-in-3dr-ublox-gps-how-is-it-differential-gps/14507/3)).
 
+### RTK Float and RTK Fix
+
+- The RTK `FLOAT` fix type is a precursor to getting to the RTK `FIX` fix type. The `FLOAT` fix type can have pretty good accuracy, even if `FIX` might be considered ideal. If the GPS is constantly staying in `FLOAT` and not moving to `FIX`, it might suggest that "the data is noisy or internally inconsistent, or otherwise lacking." For example, one of the antennas might be in a building, blocked by a building, in an area where there are lots of reflections, or in a position with a deficient a 360 degree view ([source](https://portal.u-blox.com/s/question/0D52p00008HNQ0bCAH/i-have-a-c099f9p-that-indicate-3ddgnssfloat-when-the-manual-saying-it-should-be-fixed-do-i-have-a-problem))
+
 # Definitions
 
 - **multipath error**: Errors that occur when satellite signals arrive at the receiver from different directions following different paths. They occur because the signals are diffracted or reflected by objects like buildings around the receiver rather than being received directly from the satellites. All satellite constellations are affected by it. ([source](https://www.u-blox.com/en/technologies/multipath-mitigation)).
