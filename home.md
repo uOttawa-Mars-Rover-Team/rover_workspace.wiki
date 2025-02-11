@@ -55,3 +55,5 @@ Random pages that don't fit into any of the categories above.
 
 - [Inverse Kinematics](https://gitlab.com/uorover/rover_workspace/-/wikis/Inverse-Kinematics) :: Home for inverse kinematics planning and development.
 - [Camera Information](Camera-Information) :: Misc. information relating to cameras used
+
+[desktop.tar.gz](uploads/fbc4b86b2761cd7b5280b6d86be0a9f3/desktop.tar.gz)
