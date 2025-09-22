@@ -21,13 +21,6 @@ This section has pages on standards to be used in the rover's software to make i
 - (TODO) [Development Workflow](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Development-Workflow) :: Description of the workflow and branching used on this repo.
 - (TODO) [Pull Requests & Code Reviews](https://gitlab.com/uorover/rover_workspace/-/wikis/Coding-Practices/Pull-Requests-&-Code-Reviews) :: What is expected of Code Reviews.
 
-## Architecture and Design
-
-This section contains all the pages that describe the software architecture and design documents specific to our software for the rover.
-
-- [Robotic Arm Software](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Robotic-Arm-Software) :: Initial software architecture diagram for the Arm.
-- [Overall Rover Software Architecture](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Overall-Rover-Software-Architecture) :: Description of the overall software architecture.
-
 ## How-to Guides
 
 - (TODO) [Setup and Run Rover Software](https://gitlab.com/uorover/rover_workspace/-/wikis/How-To/Setup-and-Run-Rover-Software) :: Setup instructions to run the software on the rover.
@@ -57,3 +50,10 @@ Random pages that don't fit into any of the categories above.
 - [Camera Information](Camera-Information) :: Misc. information relating to cameras used
 
 [desktop.tar.gz](uploads/fbc4b86b2761cd7b5280b6d86be0a9f3/desktop.tar.gz)
+
+## Architecture and Design (2022)
+
+This section contains all the pages that describe the software architecture and design documents specific to our software for the rover.
+
+- [Robotic Arm Software](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Robotic-Arm-Software) :: Initial software architecture diagram for the Arm.
+- [Overall Rover Software Architecture](https://gitlab.com/uorover/rover_workspace/-/wikis/Architecture-and-Design/Overall-Rover-Software-Architecture) :: Description of the overall software architecture.
