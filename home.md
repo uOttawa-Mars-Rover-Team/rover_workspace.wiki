@@ -6,6 +6,7 @@ Welcome to the uOttawa Mars Rover Wiki.
 
 This section is meant to help new team members get up to speed on the systems used in the software of the rover.
 
+- [Dev Environment Setup (Automated)](https://gitlab.com/uorover/rover_workspace/-/wikis/Dev-Environment-(Automated-Setup) :: Experimental for now
 - [Dev Environment Setup (Windows)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Windows)) :: New members please start here.
 - [Dev Environment Setup (Mac ARM)](https://gitlab.com/uorover/rover_workspace/-/wikis/Training/Dev-Environment-Setup-(Mac-ARM)) :: New member instructions for Mac
 - [Intro Material](https://gitlab.com/uorover/rover_workspace/-/wikis/Intro-Material) :: Basics and helpful links to learn rover software
