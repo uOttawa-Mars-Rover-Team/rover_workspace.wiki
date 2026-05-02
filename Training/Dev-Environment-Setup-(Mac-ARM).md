@@ -76,4 +76,4 @@ For other Ubuntu GUI options, see [this blog](https://cloudzy.com/blog/how-to-in
 
 ### Troubleshooting:
 * For network issues within the VM, set UTM bridged mode rather than shared mode.
-* If you have any questions, feel free to Contact Olivier Caron by MS teams or email at ocaro009@uottawa.ca
+* If you have any questions, feel free to Contact Olivier Caron by discord or email at ocaro009@uottawa.ca
