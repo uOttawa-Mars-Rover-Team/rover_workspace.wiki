@@ -1,8 +1,6 @@
 ---
-title: Git Branch Naming Guide
+title: Git Branch Naming Conventions
 ---
-# Git Branch Naming Conventions
-
 Standardizing our branch names helps keep the repository organized and makes it easy for the team to understand the purpose of any branch at a glance.
 
 ## Supported Prefixes
